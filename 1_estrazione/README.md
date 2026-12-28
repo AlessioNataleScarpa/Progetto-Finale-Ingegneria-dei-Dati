@@ -14,6 +14,6 @@ La lista è già nella repo: **usate quella**, così abbiamo tutti gli stessi fi
 - **Valori grezzi:** le colonne hanno i nomi del sito e i valori non sono normalizzati. Le liste usano `|`.
 - **"Titolo originale" vuoto** di solito significa uguale al titolo italiano: si completa nella fase 2.
 
-**Attenzione:** la lista sceglie le schede Movieplayer in base al titolo nell'URL. Serve a decidere cosa scaricare, **non** è una verità per valutare il record linkage. Inoltre favorisce i film con lo stesso titolo sui due siti: va detto nella relazione. Tra gli omonimi compaiono anche film successivi al 2016.
+**Attenzione:** la lista sceglie le schede Movieplayer in base al titolo nell'URL. Serve a decidere cosa scaricare, **non** è una verità per valutare il record linkage. Inoltre favorisce i film con lo stesso titolo sui due siti: va detto nella relazione. 108 schede Movieplayer sono di film successivi al 2016, omonimi o sequel.
 
 **Da fare:** annotare a mano 25 pagine per sito e calcolare precision e recall per attributo.

@@ -18,7 +18,7 @@ Dump Wikipedia ─────────► 4_arricchimento (HW5) ─► dati/
 
 | Cartella | Cosa fa | Stato |
 |---|---|---|
-| [1_estrazione](1_estrazione) | wrapper XPath: dalle pagine web ai CSV | **pronta**, provata su 25 schede per sito |
+| [1_estrazione](1_estrazione) | wrapper XPath: dalle pagine web ai CSV | **fatta**: 1026 film da ComingSoon, 570 da Movieplayer; manca la valutazione |
 | [2_allineamento](2_allineamento) | stesse colonne per tutte le sorgenti | da fare |
 | [3_record_linkage](3_record_linkage) | stesso film = stessa riga | da fare |
 | [4_arricchimento](4_arricchimento) | ricerca in Wikipedia e join | motore HW5 importato in `jts/`, il resto da fare |
@@ -29,7 +29,7 @@ Le fasi **si parlano solo tramite i CSV in `dati/`**: ognuna legge la cartella d
 
 ## Avvio
 
-Serve Python 3.11 o successivo.
+Serve Python 3.11 o successivo. I CSV della fase 1 sono già nella repo: per usarli **non** serve riscaricare le pagine. I comandi qui sotto provano il wrapper su 25 schede per sito e **sovrascrivono** quei CSV.
 
 ```
 pip install -r requirements.txt
