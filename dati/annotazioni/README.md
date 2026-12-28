@@ -34,4 +34,19 @@ Per ogni colonna:
 - **precision:** corretti / celle in cui il wrapper ha estratto un valore;
 - **recall:** corretti / celle in cui la pagina ha il campo.
 
-Una cella vuota con esito `ok` non entra in nessuno dei due conti.
+Una cella vuota con esito `ok` non entra in nessuno dei due conti. Il calcolo lo fa `python 1_estrazione/valuta_estrazione.py`, anche con il file compilato a metà.
+
+## `ann_mapping.csv`: ogni colonna è finita al posto giusto?
+
+59 righe, una per colonna di ogni sorgente. `colonna_comune` è la risposta proposta da un LLM (Claude), vuota se la colonna non ha corrispondenza. Chi controlla la corregge se serve e scrive il proprio nome in `verificato_da`.
+
+## `ann_coppie.csv`: sono lo stesso film?
+
+300 coppie, 180 difficili. `match_proposto` (1 = stesso film, 0 = film diversi) viene da un LLM (Claude). Per ogni riga si aprono `url_a` e `url_b`, si scrive la propria risposta in `match` e il proprio nome in `verificato_da`.
+
+- Coprite `match_proposto` mentre decidete: altrimenti si finisce per copiarlo.
+- Remake, seguiti e parti diverse di una saga sono film **diversi**.
+- Riedizioni e versioni di durata diversa dello stesso film sono lo **stesso** film.
+- Cominciate dalle righe con una `nota`: sono quelle con più dubbi.
+
+Le coppie sono state scelte con `3_record_linkage/campione_coppie.py`.

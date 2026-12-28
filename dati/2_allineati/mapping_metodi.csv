@@ -1,0 +1,60 @@
+sorgente,colonna_sorgente,tipo,mediana,semplice,semplice_vincoli,llm,reasonalign,reasonalign_misto
+comingsoon,Titolo,testo,,titolo_it,titolo_it,titolo_it,titolo_it,titolo_it
+comingsoon,Titolo originale,testo,,titolo_originale,titolo_originale,anno,,titolo_originale
+comingsoon,Data di uscita,data,,data_uscita_it,data_uscita_it,data_uscita_it,data_uscita_it,data_uscita_it
+comingsoon,Genere,testo,,generi,generi,generi,generi,generi
+comingsoon,Anno,anno,,anno,anno,anno,anno,anno
+comingsoon,Regia,testo,,regia,regia,regia,regia,regia
+comingsoon,Attori,testo,,cast,cast,cast,cast,cast
+comingsoon,Paese,testo,,paesi,paesi,paesi,paesi,paesi
+comingsoon,Durata,durata,112.0,durata_min,durata_min,durata_min,durata_min,durata_min
+comingsoon,Distribuzione,testo,,distribuzione,distribuzione,distribuzione,distribuzione,distribuzione
+comingsoon,Sceneggiatura,testo,,sceneggiatura,sceneggiatura,sceneggiatura,sceneggiatura,sceneggiatura
+comingsoon,Fotografia,testo,,,,,,
+comingsoon,Montaggio,testo,,,,regia,,
+comingsoon,Musiche,testo,,musiche,musiche,musiche,musiche,musiche
+comingsoon,Produzione,testo,,produzione,produzione,produzione,produzione,produzione
+movieplayer,Titolo,testo,,titolo_it,titolo_it,titolo_it,titolo_it,titolo_it
+movieplayer,Titolo originale,testo,,titolo_originale,titolo_originale,titolo_originale,,titolo_originale
+movieplayer,Titolo internazionale,testo,,titolo_originale,titolo_en,titolo_en,titolo_en,titolo_en
+movieplayer,Data di uscita,data,,data_uscita_it,data_uscita_it,data_uscita_it,data_uscita_it,data_uscita_it
+movieplayer,Genere,testo,,generi,generi,generi,generi,generi
+movieplayer,Anno,anno,,anno,anno,anno,anno,anno
+movieplayer,Regia,testo,,regia,regia,regia,regia,regia
+movieplayer,Paese,testo,,paesi,paesi,paesi,paesi,paesi
+movieplayer,Durata,durata,113.0,durata_min,durata_min,durata_min,durata_min,durata_min
+movieplayer,Distribuzione,testo,,distribuzione,distribuzione,distribuzione,distribuzione,distribuzione
+movieplayer,Cast,testo,,cast,cast,cast,cast,cast
+movieplayer,Budget,denaro_usd,,budget_usd,budget_usd,budget_usd,budget_usd,budget_usd
+movieplayer,Incassi in italia,denaro_eur,,,,,,
+movieplayer,Incassi in USA,denaro_usd,,incassi_mondo_usd,incassi_mondo_usd,,,
+movieplayer,Incassi internazionali,denaro_usd,,incassi_mondo_usd,,incassi_mondo_usd,incassi_mondo_usd,incassi_mondo_usd
+kaggle,adult,testo,,,,,,
+kaggle,belongs_to_collection,testo,,,,,,
+kaggle,budget,numero,10000000.0,budget_usd,budget_usd,budget_usd,budget_usd,budget_usd
+kaggle,genres,testo,,generi,generi,generi,generi,generi
+kaggle,homepage,testo,,,,,,
+kaggle,imdb_id,testo,,,,,,
+kaggle,original_language,testo,,,,,,
+kaggle,original_title,testo,,titolo_originale,titolo_originale,anno,,titolo_originale
+kaggle,overview,testo,,,,,,
+kaggle,popularity,numero,1.2404605,,,incassi_mondo_usd,,
+kaggle,poster_path,testo,,,,,,
+kaggle,production_companies,testo,,produzione,produzione,produzione,produzione,produzione
+kaggle,production_countries,testo,,produzione,,paesi,paesi,paesi
+kaggle,release_date,data,,data_uscita_it,data_uscita_it,anno,anno,data_uscita_it
+kaggle,revenue,numero,15930783.0,budget_usd,,incassi_mondo_usd,incassi_mondo_usd,incassi_mondo_usd
+kaggle,runtime,numero,96.0,,,durata_min,durata_min,durata_min
+kaggle,spoken_languages,testo,,,,,,
+kaggle,status,testo,,data_uscita_it,,,,
+kaggle,tagline,testo,,,,,,
+kaggle,title,testo,,titolo_en,titolo_en,titolo_en,titolo_en,titolo_en
+kaggle,video,testo,,,,,,
+kaggle,vote_average,numero,6.0,,,,,
+kaggle,vote_count,numero,12.5,durata_min,,,,
+kaggle,cast,testo,,regia,cast,cast,cast,cast
+kaggle,director,testo,,regia,regia,regia,regia,regia
+kaggle,screenplay,testo,,sceneggiatura,sceneggiatura,sceneggiatura,sceneggiatura,sceneggiatura
+kaggle,director_of_photography,testo,,,,,,
+kaggle,editor,testo,,titolo_en,,regia,,
+kaggle,original_music_composer,testo,,musiche,musiche,musiche,musiche,musiche

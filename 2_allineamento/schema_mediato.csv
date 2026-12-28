@@ -1,0 +1,17 @@
+nome,tipi,minimo,massimo,descrizione,esempi
+titolo_it,testo,,,Titolo con cui il film è uscito in Italia,Le ali della libertà|Il padrino|La città incantata|Salvate il soldato Ryan|Il silenzio degli innocenti|La vita è bella|Lo squalo|Il cavaliere oscuro
+titolo_originale,testo,,,Titolo del film nella lingua originale di produzione,The Shawshank Redemption|The Godfather|千と千尋の神隠し|Sen to Chihiro no kamikakushi|La vita è bella|Das Boot|Le fabuleux destin d'Amélie Poulain|The Silence of the Lambs
+titolo_en,testo,,,Titolo internazionale del film in lingua inglese,The Shawshank Redemption|The Godfather|Spirited Away|Life Is Beautiful|Amélie|Jaws|Saving Private Ryan|Cinema Paradiso
+anno,anno|data,,,Anno di produzione o di prima uscita del film nel mondo,1972|1994|2001|1998|2008|1975|1986|2010
+data_uscita_it,data,,,Data di uscita del film nei cinema italiani,2010-09-24|1998-10-30|2003-04-18|1999-05-07|2014-03-26|2005-05-20|2015-11-19|2016-02-11
+regia,testo,,,Nome di chi ha diretto il film,Steven Spielberg|Francis Ford Coppola|Hayao Miyazaki|Roberto Benigni|Stanley Kubrick|Martin Scorsese|Clint Eastwood|Ridley Scott
+cast,testo,,,Nomi degli attori e delle attrici che recitano nel film,Tom Hanks|Marlon Brando|Morgan Freeman|Robert De Niro|Al Pacino|Meryl Streep|Julia Roberts|Harrison Ford
+generi,testo,,,Generi cinematografici del film,Commedia|Drammatico|Azione|Fantascienza|Thriller|Horror|Animazione|Avventura
+paesi,testo,,,Paesi che hanno prodotto il film,USA|Italia|Francia|Germania|Gran Bretagna|Giappone|Spagna|Canada
+durata_min,durata|numero,40,300,Durata del film in minuti,142|175|125|116|169|124|152|148
+distribuzione,testo,,,Azienda che distribuisce il film nelle sale italiane,Medusa|01 Distribution|Warner Bros|Lucky Red|Bim|Universal|Eagle Pictures|Titanus
+sceneggiatura,testo,,,Nomi di chi ha scritto la sceneggiatura,Frank Darabont|Mario Puzo|Vincenzo Cerami|Robert Towne|Charlie Kaufman|William Goldman|Ennio Flaiano|Age
+musiche,testo,,,Nomi di chi ha composto la colonna sonora,Ennio Morricone|John Williams|Nino Rota|Hans Zimmer|Joe Hisaishi|Nicola Piovani|Howard Shore|James Horner
+produzione,testo,,,Case cinematografiche che hanno prodotto il film,Studio Ghibli|Castle Rock Entertainment|Paramount Pictures|Cecchi Gori Group|Marvel Studios|Lucasfilm|Universal Pictures|Rai Cinema
+budget_usd,denaro_usd|numero,10000,1000000000,Costo di produzione del film in dollari,25000000|6000000|18000000|150000000|3500000|90000000|40000000|12000000
+incassi_mondo_usd,denaro_usd|numero,10000,10000000000,Incasso totale del film in tutto il mondo in dollari,30000000|250000000|275000000|800000000|1000000000|15000000|90000000|450000000

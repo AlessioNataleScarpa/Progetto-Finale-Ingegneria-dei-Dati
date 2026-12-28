@@ -54,3 +54,12 @@ def test_lista():
     assert trovati == ["https://www.comingsoon.it/film/l-avventura/7/scheda/"]
     mp = [f"https://movieplayer.it/film/{s}/" for s in ("lavventura_1", "lavventura-2_2", "psycho_3")]
     assert abbina(trovati, mp) == ([mp[0]], [mp[1]])
+
+
+def test_precision_e_recall():
+    from valuta_estrazione import conta
+
+    casi = [("98 min", "ok", ""), ("", "ok", ""), ("98 min", "no", "89 min"), ("", "no", "89 min"), ("98 min", "no", "")]
+    righe = [{"record_id": "sito:1", "colonna": "Durata", "valore_estratto": v, "esito": e, "valore_corretto": c}
+             for v, e, c in casi]
+    assert conta(righe)["sito", "Durata"] == [1, 3, 3]

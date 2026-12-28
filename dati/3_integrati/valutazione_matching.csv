@@ -1,0 +1,11 @@
+metodo,coppie,quante,precision,recall,f1
+regole,tutte,300,0.981,0.963,0.972
+regole,difficili,180,0.882,0.789,0.833
+appreso,tutte,300,1.000,0.963,0.981
+appreso,difficili,180,1.000,0.789,0.882
+llm_coppia,tutte,300,0.989,0.852,0.915
+llm_coppia,difficili,180,0.938,0.789,0.857
+comem,tutte,300,0.962,0.926,0.943
+comem,difficili,180,0.818,0.947,0.878
+cascata,tutte,300,1.000,0.991,0.995
+cascata,difficili,180,1.000,0.947,0.973

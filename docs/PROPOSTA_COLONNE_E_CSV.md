@@ -25,7 +25,7 @@ MYmovies e The Numbers sono esclusi: i loro termini vietano l'estrazione automat
 | `anno` | `AAAA` | da `release_date` | Anno | Anno |
 | `data_uscita_it` | `AAAA-MM-GG` | – | Data di uscita | Data di uscita (Italia) |
 | `regia` | lista | da `credits.crew` | Regia | Regia |
-| `cast` | lista, primi 5 | da `credits.cast` | Attori | Cast |
+| `cast` | lista (da Kaggle i primi 10) | da `credits.cast` | Attori | Cast |
 | `generi` | lista, in italiano | `genres` | Genere | Genere |
 | `paesi` | lista, codici ISO (`US`, `IT`) | `production_countries` | Paese | Paese |
 | `durata_min` | intero | `runtime` | Durata | Durata |
@@ -56,9 +56,10 @@ Attenzione: `title` di Kaggle e "Titolo" di ComingSoon **sembrano** la stessa co
 | Fase | File prodotto | Contenuto |
 |---|---|---|
 | 1. Estrazione | `estratti_comingsoon.csv`, `estratti_movieplayer.csv` | valori **grezzi** con i nomi di colonna **del sito** |
-| 2. Allineamento | `mapping.csv` | quale colonna della sorgente va in quale colonna comune |
+| 2. Allineamento | `mapping_metodi.csv` | mapping trovato da ogni metodo; quello usato è `annotazioni/ann_mapping.csv` |
 | 2. Allineamento | `allineati_<sorgente>.csv`, uno per sorgente | colonne del punto 2, valori normalizzati |
-| 3. Record linkage | `coppie.csv` | coppie candidate con il risultato del matching |
+| 3. Record linkage | `candidati.csv` | coppie scelte dal blocking |
+| 3. Record linkage | `coppie.csv` | coppie accettate, con metodo e punteggio |
 | 3. Record linkage | `entita.csv` | quali record sono lo stesso film |
 | 3. Record linkage | `integrata.csv` | **la tabella unica**, una riga per film |
 | 4. Arricchimento | `integrata_finale.csv` | `integrata.csv` più le colonne da Wikipedia |
@@ -74,7 +75,7 @@ record_id,url,Titolo,Titolo originale,Anno,Regia,Durata
 comingsoon:1243,https://www.comingsoon.it/film/le-ali-della-liberta/1243/scheda/,Le Ali della Libertà,The Shawshank Redemption,1994,Frank Darabont,135 min
 ```
 
-**Fase 2**, `mapping.csv`:
+**Fase 2**, `ann_mapping.csv` (prime tre colonne):
 
 ```csv
 sorgente,colonna_sorgente,colonna_comune
@@ -91,11 +92,11 @@ record_id,url,titolo_it,titolo_originale,anno,regia,durata_min
 comingsoon:1243,https://www.comingsoon.it/film/le-ali-della-liberta/1243/scheda/,Le Ali della Libertà,The Shawshank Redemption,1994,Frank Darabont,135
 ```
 
-**Fase 3**, `coppie.csv` (`match` vale 1 o 0):
+**Fase 3**, `coppie.csv`:
 
 ```csv
-record_id_a,record_id_b,blocking,metodo,punteggio,match
-comingsoon:1243,movieplayer:299,anno_regia,regole,0.93,1
+record_id_a,record_id_b,metodo,punteggio
+comingsoon:1243,kaggle:278,concordi,0.965
 ```
 
 **Fase 3**, `entita.csv`:
@@ -154,8 +155,8 @@ La copia del titolo si fa in **fase 2**: in fase 1 il campo resta vuoto, altrime
 | File | Colonne | Minimo richiesto |
 |---|---|---|
 | `ann_estrazione.csv` | `record_id,url,colonna,valore_estratto,esito,valore_corretto,annotatore` | 25 pagine per sito |
-| `ann_mapping.csv` | come `mapping.csv` | tutte le colonne |
-| `ann_coppie.csv` | `record_id_a,record_id_b,match,difficile,annotatore` | 200 coppie, anche difficili |
+| `ann_mapping.csv` | `sorgente,colonna_sorgente,colonna_comune,nota,verificato_da` | tutte le colonne |
+| `ann_coppie.csv` | `record_id_a,record_id_b,difficile,match_proposto,match,nota,verificato_da,url_a,url_b` | 200 coppie, anche difficili |
 | `ann_tabelle.csv` | `query,posizione,tabella,join_sensato,motivo` | 5 query × 10 tabelle |
 
 In `ann_estrazione.csv` i nomi di colonna sono quelli del sito. `esito` è `ok` o `no`; con `no`, `valore_corretto` vuoto significa che il dato non è nella pagina.
@@ -167,5 +168,3 @@ In `ann_estrazione.csv` i nomi di colonna sono quelli del sito. `esito` è `ok` 
 3. Chi prepara la lista dei film da cercare? Serve **prima** di scaricare le pagine, così i due siti contengono gli stessi film.
 
 **Fuori dallo schema, di proposito:** voti del pubblico (scale diverse) e premi, che vogliamo aggiungere da Wikipedia in fase 4.
-
-**Da verificare:** le colonne dei siti vengono da poche schede, quelle di Kaggle dalla descrizione nel piano e dalla struttura nota del dataset, senza aver aperto il file.

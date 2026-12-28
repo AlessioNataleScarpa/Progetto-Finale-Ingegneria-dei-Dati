@@ -1,0 +1,6 @@
+metodo,precision,recall,f1,f1_comingsoon,f1_movieplayer,f1_kaggle,errori_cardinalita,errori_tipo
+semplice,0.786,0.846,0.815,1.000,0.889,0.571,7,2
+semplice_vincoli,0.944,0.872,0.907,1.000,0.923,0.783,0,0
+llm,0.881,0.949,0.914,0.889,1.000,0.857,5,3
+reasonalign,1.000,0.923,0.960,0.960,0.960,0.960,0,0
+reasonalign_misto,0.974,0.974,0.974,1.000,1.000,0.923,0,0
