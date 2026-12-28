@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+
+# Pagine scaricate e dataset esterni: restano in locale, non si ripubblicano
+dati/html/*
+dati/esterni/*
+!dati/html/.gitkeep
+!dati/esterni/.gitkeep
