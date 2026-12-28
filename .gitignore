@@ -8,3 +8,9 @@ dati/html/*
 dati/esterni/*
 !dati/html/.gitkeep
 !dati/esterni/.gitkeep
+
+# Fase 3: ambiente uv, modelli quantizzati GGUF e cache locali
+3_record_linkage/.venv/
+3_record_linkage/.models/
+3_record_linkage/.cache/
+*.gguf

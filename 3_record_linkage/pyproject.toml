@@ -1,0 +1,25 @@
+[project]
+name = "record-linkage-film"
+version = "0.1.0"
+description = "Fase 3: Record Linkage per il dominio Film con ComEM adattato a modelli System One e Gemma 4 31B"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-core>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "google-genai>=1.0.0",
+    "rapidfuzz>=3.9.0",
+    "httpx>=0.27.0",
+    "huggingface-hub>=0.25.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "jinja2>=3.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
