@@ -1,0 +1,71 @@
+query,colonna_query,posto,tabella,colonna,intestazione,in_comune,valori_colonna
+titolo_inglese,titolo_en__kaggle,1,http://dbpedia.org/resource/2014_in_home_video?dbpv=2016-10&nif=table&ref=2_2,0,Title,175,1734
+titolo_inglese,titolo_en__kaggle,2,http://dbpedia.org/resource/List_of_Everything_Wrong_With..._episodes?dbpv=2016-10&nif=table&ref=1_2,0,Title,113,353
+titolo_inglese,titolo_en__kaggle,3,http://dbpedia.org/resource/Golden_Globe_Award_for_Best_Original_Score?dbpv=2016-10&nif=table&ref=1_2,1,Film,90,299
+titolo_inglese,titolo_en__kaggle,4,http://dbpedia.org/resource/List_of_3D_films?dbpv=2016-10&nif=table&ref=1_3,0,Title,85,489
+titolo_inglese,titolo_en__kaggle,5,http://dbpedia.org/resource/Sound_&_Vision_India?dbpv=2016-10&nif=table&ref=2.1_3,0,Film title,51,158
+titolo_inglese,titolo_en__kaggle,6,http://dbpedia.org/resource/Classic_100_Music_in_the_Movies_(ABC)?dbpv=2016-10&nif=table&ref=1_2,1,Film,42,91
+titolo_inglese,titolo_en__kaggle,7,http://dbpedia.org/resource/List_of_Academy_Awards_ceremonies?dbpv=2016-10&nif=table&ref=3_2,2,Best Picture Winner,40,88
+titolo_inglese,titolo_en__kaggle,8,http://dbpedia.org/resource/List_of_presenters_of_Best_Picture_Academy_Award?dbpv=2016-10&nif=table&ref=1_2,3,Best Picture,40,88
+titolo_inglese,titolo_en__kaggle,9,http://dbpedia.org/resource/Done_In_60_Seconds_Award?dbpv=2016-10&nif=table&ref=3.2_2,2,Film,40,101
+titolo_inglese,titolo_en__kaggle,10,http://dbpedia.org/resource/List_of_British_Academy_Award_nominees_and_winners?dbpv=2016-10&nif=table&ref=3.8_2,1,Film,40,128
+titolo_animazione,titolo_en__kaggle,1,http://dbpedia.org/resource/List_of_3D_films?dbpv=2016-10&nif=table&ref=1_3,0,Title,39,489
+titolo_animazione,titolo_en__kaggle,2,http://dbpedia.org/resource/List_of_computer-animated_films?dbpv=2016-10&nif=table&ref=1_2,0,Film,32,273
+titolo_animazione,titolo_en__kaggle,3,http://dbpedia.org/resource/The_Art_of...?dbpv=2016-10&nif=table&ref=1_2,3,Film/Work,22,71
+titolo_animazione,titolo_en__kaggle,4,http://dbpedia.org/resource/2014_in_home_video?dbpv=2016-10&nif=table&ref=2_2,0,Title,18,1734
+titolo_animazione,titolo_en__kaggle,5,http://dbpedia.org/resource/List_of_Annie_Awards_ceremonies?dbpv=2016-10&nif=table&ref=2_3,3,,15,25
+titolo_animazione,titolo_en__kaggle,6,http://dbpedia.org/resource/List_of_animated_feature_films_awards?dbpv=2016-10&nif=table&ref=1.1.1_3,2,Annies,15,25
+titolo_animazione,titolo_en__kaggle,7,http://dbpedia.org/resource/Annie_Award_for_Best_Animated_Feature?dbpv=2016-10&nif=table&ref=1.3_2,1,Film,14,43
+titolo_animazione,titolo_en__kaggle,8,http://dbpedia.org/resource/List_of_Everything_Wrong_With..._episodes?dbpv=2016-10&nif=table&ref=1_2,0,Title,14,353
+titolo_animazione,titolo_en__kaggle,9,http://dbpedia.org/resource/List_of_animated_feature_films_nominated_for_Academy_Awards?dbpv=2016-10&nif=table&ref=3.1_2,1,Film,13,27
+titolo_animazione,titolo_en__kaggle,10,http://dbpedia.org/resource/James_Baxter_(animator)?dbpv=2016-10&nif=table&ref=1_2,0,Title,12,29
+titolo_italiano,titolo_it__comingsoon,1,http://dbpedia.org/resource/2014_in_home_video?dbpv=2016-10&nif=table&ref=2_2,0,Title,54,1734
+titolo_italiano,titolo_it__comingsoon,2,http://dbpedia.org/resource/List_of_Everything_Wrong_With..._episodes?dbpv=2016-10&nif=table&ref=1_2,0,Title,40,353
+titolo_italiano,titolo_it__comingsoon,3,http://dbpedia.org/resource/Golden_Globe_Award_for_Best_Original_Score?dbpv=2016-10&nif=table&ref=1_2,1,Film,31,299
+titolo_italiano,titolo_it__comingsoon,4,http://dbpedia.org/resource/List_of_3D_films?dbpv=2016-10&nif=table&ref=1_3,0,Title,26,489
+titolo_italiano,titolo_it__comingsoon,5,http://dbpedia.org/resource/Done_In_60_Seconds_Award?dbpv=2016-10&nif=table&ref=3.2_2,2,Film,20,101
+titolo_italiano,titolo_it__comingsoon,6,http://dbpedia.org/resource/Sound_&_Vision_India?dbpv=2016-10&nif=table&ref=2.1_3,0,Film title,20,158
+titolo_italiano,titolo_it__comingsoon,7,http://dbpedia.org/resource/List_of_British_Academy_Award_nominees_and_winners?dbpv=2016-10&nif=table&ref=3.8_2,1,Film,15,128
+titolo_italiano,titolo_it__comingsoon,8,http://dbpedia.org/resource/Shakti_Singh_(actor)?dbpv=2016-10&nif=table&ref=3.1_2,0,Film title,14,77
+titolo_italiano,titolo_it__comingsoon,9,http://dbpedia.org/resource/MTV_Movie_Award_for_Best_Performance?dbpv=2016-10&nif=table&ref=1.2_2,2,Film,14,84
+titolo_italiano,titolo_it__comingsoon,10,http://dbpedia.org/resource/List_of_American_superhero_films?dbpv=2016-10&nif=table&ref=1_2,1,Film,14,183
+originale_italiani,titolo_originale__kaggle,1,http://dbpedia.org/resource/List_of_Italian_films_of_1968?dbpv=2016-10&nif=table&ref=0_1,0,Title,34,339
+originale_italiani,titolo_originale__kaggle,2,http://dbpedia.org/resource/List_of_Italian_films_of_1967?dbpv=2016-10&nif=table&ref=0_1,0,Title,31,311
+originale_italiani,titolo_originale__kaggle,3,http://dbpedia.org/resource/David_di_Donatello_for_Best_Film?dbpv=2016-10&nif=table&ref=31_2,1,Original title,30,44
+originale_italiani,titolo_originale__kaggle,4,http://dbpedia.org/resource/List_of_Italian_films_of_1969?dbpv=2016-10&nif=table&ref=0_1,0,Title,30,309
+originale_italiani,titolo_originale__kaggle,5,http://dbpedia.org/resource/David_di_Donatello_for_Best_Actress?dbpv=2016-10&nif=table&ref=1.7_2,3,Original Title,27,36
+originale_italiani,titolo_originale__kaggle,6,http://dbpedia.org/resource/List_of_Italian_films_of_1966?dbpv=2016-10&nif=table&ref=2_2,0,Title,27,278
+originale_italiani,titolo_originale__kaggle,7,http://dbpedia.org/resource/David_di_Donatello_for_Best_Film?dbpv=2016-10&nif=table&ref=32_2,1,Original title,25,29
+originale_italiani,titolo_originale__kaggle,8,http://dbpedia.org/resource/List_of_compositions_by_Ennio_Morricone?dbpv=2016-10&nif=table&ref=1.3_2,0,Title,23,138
+originale_italiani,titolo_originale__kaggle,9,http://dbpedia.org/resource/David_di_Donatello_for_Best_Actress?dbpv=2016-10&nif=table&ref=1.6_2,3,Original Title,22,46
+originale_italiani,titolo_originale__kaggle,10,http://dbpedia.org/resource/Commedia_all'italiana?dbpv=2016-10&nif=table&ref=4_2,0,Title,20,66
+regia,regia__kaggle,1,http://dbpedia.org/resource/List_of_thriller_films_of_the_1990s?dbpv=2016-10&nif=table&ref=0_1,1,Director,76,228
+regia,regia__kaggle,2,http://dbpedia.org/resource/List_of_thriller_films_of_the_2000s?dbpv=2016-10&nif=table&ref=0_1,1,Director,74,283
+regia,regia__kaggle,3,http://dbpedia.org/resource/List_of_American_films_of_1998?dbpv=2016-10&nif=table&ref=1.1_2,1,Director,65,238
+regia,regia__kaggle,4,http://dbpedia.org/resource/List_of_science_fiction_films_of_the_2000s?dbpv=2016-10&nif=table&ref=1_2,1,Director,59,261
+regia,regia__kaggle,5,http://dbpedia.org/resource/List_of_fantasy_films_of_the_2000s?dbpv=2016-10&nif=table&ref=1_2,1,Director,58,192
+regia,regia__kaggle,6,http://dbpedia.org/resource/List_of_American_films_of_1991?dbpv=2016-10&nif=table&ref=1.1_2,1,Director,57,187
+regia,regia__kaggle,7,http://dbpedia.org/resource/List_of_American_films_of_1993?dbpv=2016-10&nif=table&ref=1.1_2,1,Director,57,192
+regia,regia__kaggle,8,http://dbpedia.org/resource/List_of_thriller_films_of_the_1970s?dbpv=2016-10&nif=table&ref=0_1,1,Director,53,135
+regia,regia__kaggle,9,http://dbpedia.org/resource/List_of_action_films_of_the_1990s?dbpv=2016-10&nif=table&ref=0_1,1,Director,49,223
+regia,regia__kaggle,10,http://dbpedia.org/resource/Michael_Caine_filmography?dbpv=2016-10&nif=table&ref=1_2,2,Director,48,110
+musiche,musiche__kaggle,1,http://dbpedia.org/resource/London_Symphony_Orchestra_filmography?dbpv=2016-10&nif=table&ref=1_2,1,Composer,36,120
+musiche,musiche__kaggle,2,http://dbpedia.org/resource/Saturn_Award_for_Best_Music?dbpv=2016-10&nif=table&ref=1.4_2,1,Composer,29,40
+musiche,musiche__kaggle,3,http://dbpedia.org/resource/Saturn_Award_for_Best_Music?dbpv=2016-10&nif=table&ref=1.3_2,1,Composer,26,35
+musiche,musiche__kaggle,4,http://dbpedia.org/resource/Satellite_Award_for_Best_Original_Score?dbpv=2016-10&nif=table&ref=1.2_2,2,Composer(s),26,39
+musiche,musiche__kaggle,5,http://dbpedia.org/resource/Classic_100_Music_in_the_Movies_(ABC)?dbpv=2016-10&nif=table&ref=1_2,0,Composer,24,67
+musiche,musiche__kaggle,6,http://dbpedia.org/resource/Walt_Disney_Records_discography?dbpv=2016-10&nif=table&ref=1.8_2,1,Artist,18,25
+musiche,musiche__kaggle,7,http://dbpedia.org/resource/Saturn_Award_for_Best_Music?dbpv=2016-10&nif=table&ref=1.2_2,1,Composer,18,32
+musiche,musiche__kaggle,8,http://dbpedia.org/resource/Satellite_Award_for_Best_Original_Score?dbpv=2016-10&nif=table&ref=1.3_2,2,Composer(s),15,22
+musiche,musiche__kaggle,9,http://dbpedia.org/resource/Saturn_Award_for_Best_Music?dbpv=2016-10&nif=table&ref=1.5_2,1,Composer,15,22
+musiche,musiche__kaggle,10,http://dbpedia.org/resource/Satellite_Award_for_Best_Original_Score?dbpv=2016-10&nif=table&ref=1.1_2,2,Composer(s),14,17
+anno,anno__kaggle,1,http://dbpedia.org/resource/Norway_in_the_Eurovision_Song_Contest?dbpv=2016-10&nif=table&ref=1_2,0,Year,58,58
+anno,anno__kaggle,2,http://dbpedia.org/resource/Sweden_in_the_Eurovision_Song_Contest?dbpv=2016-10&nif=table&ref=2_2,0,Year,58,60
+anno,anno__kaggle,3,http://dbpedia.org/resource/United_States_Men's_Curling_Championship?dbpv=2016-10&nif=table&ref=1_2,0,Year,58,61
+anno,anno__kaggle,4,http://dbpedia.org/resource/United_Kingdom_in_the_Eurovision_Song_Contest?dbpv=2016-10&nif=table&ref=3_2,0,Year,58,61
+anno,anno__kaggle,5,http://dbpedia.org/resource/Belgium_in_the_Eurovision_Song_Contest?dbpv=2016-10&nif=table&ref=2_2,0,Year,58,62
+anno,anno__kaggle,6,http://dbpedia.org/resource/Switzerland_in_the_Eurovision_Song_Contest?dbpv=2016-10&nif=table&ref=2_2,0,Year,58,62
+anno,anno__kaggle,7,http://dbpedia.org/resource/List_of_Eurovision_Song_Contest_presenters?dbpv=2016-10&nif=table&ref=1_2,0,Year,58,62
+anno,anno__kaggle,8,http://dbpedia.org/resource/World_Curling_Championships?dbpv=2016-10&nif=table&ref=3.1_2,0,Year,58,62
+anno,anno__kaggle,9,http://dbpedia.org/resource/Miss_Kansas_USA?dbpv=2016-10&nif=table&ref=2_2,0,Year,58,62
+anno,anno__kaggle,10,http://dbpedia.org/resource/France_in_the_Eurovision_Song_Contest?dbpv=2016-10&nif=table&ref=3_2,0,Year,58,62

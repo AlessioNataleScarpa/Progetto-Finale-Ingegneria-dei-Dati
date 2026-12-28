@@ -115,11 +115,11 @@ entity_id,record_id__kaggle,record_id__comingsoon,record_id__movieplayer,titolo_
 F0001,kaggle:278,comingsoon:1243,movieplayer:299,The Shawshank Redemption,142,135,142
 ```
 
-**Fase 4**, `integrata_finale.csv` aggiunge in fondo, per ogni tabella usata, i nuovi attributi e la loro provenienza:
+**Fase 4**, `integrata_finale.csv` aggiunge in fondo, per ogni tabella usata, i nuovi attributi, con la tabella nel nome della colonna. `colonne_wikipedia.csv` e `join.csv` dicono da quale tabella e riga viene ogni valore:
 
 ```csv
-entity_id,wiki_oscar_esito,wiki_oscar_esito__fonte
-F0001,Nominee,<id della tabella Wikipedia>
+entity_id,esito__wikipedia_golden_globe_musica
+F01234,vinto
 ```
 
 ### Perché una colonna per sorgente

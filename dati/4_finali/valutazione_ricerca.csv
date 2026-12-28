@@ -1,0 +1,8 @@
+query,tabelle,stessa_entita,join_sensati,precision_10,quota_valori_unici
+titolo_inglese,10,10,9,0.90,0.98
+titolo_animazione,10,10,9,0.90,1.00
+titolo_italiano,10,10,9,0.90,1.00
+originale_italiani,10,10,10,1.00,1.00
+regia,10,10,0,0.00,0.66
+musiche,10,10,0,0.00,0.63
+anno,10,0,0,0.00,0.00

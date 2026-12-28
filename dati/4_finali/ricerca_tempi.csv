@@ -1,0 +1,15 @@
+query,algoritmo,valori,valori_nel_dump,postings_letti,millisecondi
+titolo_inglese,mergelist,962,915,45919,17.6
+titolo_inglese,mergeopt,962,915,35163,25.5
+titolo_animazione,mergelist,84,83,4040,4.3
+titolo_animazione,mergeopt,84,83,3735,3.5
+titolo_italiano,mergelist,895,355,29216,7.6
+titolo_italiano,mergeopt,895,355,18663,9.2
+originale_italiani,mergelist,1375,798,12389,8.5
+originale_italiani,mergeopt,1375,798,10554,10.2
+regia,mergelist,613,579,20325,4.9
+regia,mergeopt,613,579,18866,8.9
+musiche,mergelist,332,248,4021,3.0
+musiche,mergeopt,332,248,3450,4.8
+anno,mergelist,58,58,352943,11.5
+anno,mergeopt,58,58,233486,9.8

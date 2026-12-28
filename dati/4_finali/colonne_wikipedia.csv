@@ -1,0 +1,13 @@
+colonna,tabella,colonna_wikipedia
+compositore__wikipedia_golden_globe_musica,http://dbpedia.org/resource/Golden_Globe_Award_for_Best_Original_Score?dbpv=2016-10&nif=table&ref=1_2,Composer(s)
+esito__wikipedia_golden_globe_musica,http://dbpedia.org/resource/Golden_Globe_Award_for_Best_Original_Score?dbpv=2016-10&nif=table&ref=1_2,Composer(s)
+cerimonia__wikipedia_oscar_miglior_film,http://dbpedia.org/resource/List_of_presenters_of_Best_Picture_Academy_Award?dbpv=2016-10&nif=table&ref=1_2,Ceremony
+consegnato_da__wikipedia_oscar_miglior_film,http://dbpedia.org/resource/List_of_presenters_of_Best_Picture_Academy_Award?dbpv=2016-10&nif=table&ref=1_2,Presenter
+editore_fumetto__wikipedia_supereroi,http://dbpedia.org/resource/List_of_American_superhero_films?dbpv=2016-10&nif=table&ref=1_2,Publisher
+incassi_mondo_usd__wikipedia_supereroi,http://dbpedia.org/resource/List_of_American_superhero_films?dbpv=2016-10&nif=table&ref=1_2,Worldwide gross
+titolo_inglese__wikipedia_david_miglior_film,http://dbpedia.org/resource/David_di_Donatello_for_Best_Film?dbpv=2016-10&nif=table&ref=31_2,English title
+titolo_inglese__wikipedia_david_miglior_film,http://dbpedia.org/resource/David_di_Donatello_for_Best_Film?dbpv=2016-10&nif=table&ref=32_2,English title
+ripresa__wikipedia_film_3d,http://dbpedia.org/resource/List_of_3D_films?dbpv=2016-10&nif=table&ref=1_3,Camera System
+formato__wikipedia_film_3d,http://dbpedia.org/resource/List_of_3D_films?dbpv=2016-10&nif=table&ref=1_3,Aspect Ratio
+studio__wikipedia_animazione_cgi,http://dbpedia.org/resource/List_of_computer-animated_films?dbpv=2016-10&nif=table&ref=1_2,Studio
+paese__wikipedia_animazione_cgi,http://dbpedia.org/resource/List_of_computer-animated_films?dbpv=2016-10&nif=table&ref=1_2,Country
