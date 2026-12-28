@@ -54,7 +54,7 @@ python 3_record_linkage/valuta_linkage.py
 python 3_record_linkage/integra.py
 python 4_arricchimento/arricchisci.py
 python 4_arricchimento/valuta_arricchimento.py
-python -m pytest 1_estrazione 2_allineamento 3_record_linkage 4_arricchimento
+python -m pytest 1_estrazione 2_allineamento 3_record_linkage/test_linkage.py 4_arricchimento
 ```
 
 Le risposte del modello sono già registrate in `dati/llm/chiamate.jsonl`. Se cambiano le etichette o i dati, può servire Ollama per le domande nuove ([istruzioni](2_allineamento/README.md#rifare-le-chiamate-al-modello)).
