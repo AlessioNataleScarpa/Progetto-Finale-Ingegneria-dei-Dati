@@ -16,4 +16,4 @@ La lista è già nella repo: **usate quella**, così abbiamo tutti gli stessi fi
 
 **Attenzione:** la lista sceglie le schede Movieplayer in base al titolo nell'URL. Serve a decidere cosa scaricare, **non** è una verità per valutare il record linkage. Inoltre favorisce i film con lo stesso titolo sui due siti: va detto nella relazione. 108 schede Movieplayer sono di film successivi al 2016, omonimi o sequel.
 
-**Da fare:** annotare a mano 25 pagine per sito e calcolare precision e recall per attributo.
+**Da fare:** compilare `dati/annotazioni/ann_estrazione.csv` ([istruzioni](../dati/annotazioni/README.md)) e calcolare precision e recall per attributo. Il file è stato creato con `campione_annotazione.py`.

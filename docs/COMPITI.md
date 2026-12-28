@@ -4,7 +4,7 @@ Situazione al 28/12/2026. I minimi vengono dalla consegna.
 
 | # | Compito | C'è già | Manca |
 |---|---|---|---|
-| 1 | **Estrazione** | wrapper XPath, test, CSV completi (1026 film ComingSoon, 570 Movieplayer) | annotare 25 pagine per sito; precision e recall per attributo |
+| 1 | **Estrazione** | wrapper XPath, test, CSV completi (1026 film ComingSoon, 570 Movieplayer) | compilare `ann_estrazione.csv` (750 celle, già pronto); precision e recall per attributo |
 | 2 | **Allineamento** (HW1) | proposta di 16 colonne, CSV Kaggle controllato | lettura di Kaggle; variante di ReasonAlign; normalizzazione; mapping a mano; precision e recall |
 | 3 | **Record linkage** (HW2) | formato dei file | 2 strategie di blocking; 2 metodi di matching (regole e ComEM); 200 coppie annotate; metriche; tabella integrata |
 | 4 | **Wikipedia** (HW5) | motore di ricerca, dump e indice provati (sul PC di Alessio Pecilli) | 5 query sulla tabella integrata; 50 tabelle giudicate; lettura delle tabelle trovate; join con almeno 2; join scartati |

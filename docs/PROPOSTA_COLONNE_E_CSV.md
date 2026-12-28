@@ -153,12 +153,12 @@ La copia del titolo si fa in **fase 2**: in fase 1 il campo resta vuoto, altrime
 
 | File | Colonne | Minimo richiesto |
 |---|---|---|
-| `ann_estrazione.csv` | `record_id,colonna,valore_corretto,annotatore` | 25 pagine per sito |
+| `ann_estrazione.csv` | `record_id,url,colonna,valore_estratto,esito,valore_corretto,annotatore` | 25 pagine per sito |
 | `ann_mapping.csv` | come `mapping.csv` | tutte le colonne |
 | `ann_coppie.csv` | `record_id_a,record_id_b,match,difficile,annotatore` | 200 coppie, anche difficili |
 | `ann_tabelle.csv` | `query,posizione,tabella,join_sensato,motivo` | 5 query × 10 tabelle |
 
-In `ann_estrazione.csv` i nomi di colonna sono quelli del sito. `valore_corretto` vuoto significa che il dato non è nella pagina.
+In `ann_estrazione.csv` i nomi di colonna sono quelli del sito. `esito` è `ok` o `no`; con `no`, `valore_corretto` vuoto significa che il dato non è nella pagina.
 
 ## 8. Da decidere insieme
 
