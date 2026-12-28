@@ -21,7 +21,9 @@ Dump Wikipedia ─────────► 4_arricchimento (HW5) ─► dati/
 | [1_estrazione](1_estrazione) | wrapper XPath: dalle pagine web ai CSV | **pronta**, provata su 25 schede per sito |
 | [2_allineamento](2_allineamento) | stesse colonne per tutte le sorgenti | da fare |
 | [3_record_linkage](3_record_linkage) | stesso film = stessa riga | da fare |
-| [4_arricchimento](4_arricchimento) | ricerca in Wikipedia e join | da fare |
+| [4_arricchimento](4_arricchimento) | ricerca in Wikipedia e join | motore HW5 importato in `jts/`, il resto da fare |
+
+**Chi fa cosa:** [docs/COMPITI.md](docs/COMPITI.md). **Fonti e licenze:** [docs/FONTI.md](docs/FONTI.md).
 
 Le fasi **si parlano solo tramite i CSV in `dati/`**: ognuna legge la cartella della precedente e scrive nella propria. Il formato dei file è in [docs/PROPOSTA_COLONNE_E_CSV.md](docs/PROPOSTA_COLONNE_E_CSV.md) (bozza da approvare).
 
@@ -33,14 +35,14 @@ Serve Python 3.11 o successivo.
 pip install -r requirements.txt
 python 1_estrazione/scarica.py --limite 25
 python 1_estrazione/estrai.py
-python -m pytest
+python -m pytest 1_estrazione
 ```
 
 Senza `--limite` si scaricano tutte le schede della lista.
 
 ## Docker
 
-Per ora non serve: c'è solo Python con due librerie. Conviene aggiungerlo alla fase 4, quando entra il motore Java dell'HW5: un `docker-compose.yml` con un servizio per fase e `dati/` come volume condiviso. Le cartelle sono già divise così.
+Per ora non serve. Conviene aggiungerlo quando la fase 4 userà davvero il motore Java dell'HW5: un `docker-compose.yml` con un servizio per fase e `dati/` come volume condiviso. Le cartelle sono già divise così.
 
 ## Dati
 
