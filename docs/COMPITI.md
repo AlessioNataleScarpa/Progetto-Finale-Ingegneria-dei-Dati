@@ -4,22 +4,22 @@ Situazione al 28/12/2026. I minimi vengono dalla consegna.
 
 | # | Compito | C'è già | Manca |
 |---|---|---|---|
-| 1 | **Estrazione** | wrapper XPath, test, CSV completi (1026 film ComingSoon, 570 Movieplayer) | compilare `ann_estrazione.csv` (750 celle, già pronto), poi lanciare `valuta_estrazione.py` |
+| 1 | **Estrazione** | wrapper XPath, test, CSV completi (1026 film ComingSoon, 570 Movieplayer) | verificare a mano `ann_estrazione.csv` (750 celle), poi lanciare `valuta_estrazione.py` |
 | 2 | **Allineamento** (HW1) | lettura di Kaggle, 5 metodi confrontati (compreso ReasonAlign), normalizzazione, metriche | verificare a mano `ann_mapping.csv` (59 colonne) |
 | 3 | **Record linkage** (HW2) | 2 strategie di blocking, 5 metodi di matching (compreso ComEM), metriche, tabella integrata | verificare a mano `ann_coppie.csv` (300 coppie), poi rilanciare valutazione e integrazione |
 | 4 | **Wikipedia** (HW5) | 7 query, 70 tabelle giudicate, join con 6 tabelle, join scartati discussi, metriche, `integrata_finale.csv` | verificare a mano `ann_tabelle.csv` (70 tabelle) e `ann_join.csv` (120 abbinamenti) |
-| 5 | **Consegna** | README, fonti e licenze | relazione di circa 10 pagine, slide |
+| 5 | **Consegna** | README, fonti e licenze, bozza di relazione (10 pagine) e slide (12) | aggiornare i numeri dopo le verifiche, rileggere, email al professore |
 
 ## Proposta di divisione in tre
 
 | Persona | Compiti | Può iniziare |
 |---|---|---|
-| **A** | annotazioni della fase 1; relazione delle fasi 1 e 2 | subito |
-| **B** | verifica di mapping e coppie; relazione della fase 3 | subito |
-| **C** | verifica di tabelle e join; relazione della fase 4 | subito |
-| **Tutti** | relazione e slide della propria fase; una parte delle annotazioni di ogni fase | alla fine; le annotazioni prima possibile |
+| **A** | verifica delle annotazioni della fase 1; rilettura della relazione, fasi 1 e 2 | subito |
+| **B** | verifica di mapping e coppie; rilettura della relazione, fase 3 | subito |
+| **C** | verifica di tabelle e join; rilettura della relazione, fase 4 | subito |
+| **Tutti** | esposizione della propria fase; una parte delle annotazioni di ogni fase | alla fine; le annotazioni prima possibile |
 
-Il codice è completo: restano le annotazioni, la relazione e le slide. Se una verifica cambia le etichette della fase 3, vanno rilanciate anche `integra.py` e la fase 4.
+Il codice è completo: restano la verifica delle annotazioni e la rilettura di relazione e slide. Se una verifica cambia le etichette della fase 3, vanno rilanciate anche `integra.py` e la fase 4.
 
 Ognuno deve saper spiegare anche le fasi degli altri: per questo le annotazioni si dividono tra tutti.
 

@@ -14,7 +14,7 @@ Per ogni riga si apre `url`, si cerca il campo `colonna` **nella pagina** e si c
 | La cella è vuota ma nella pagina il campo c'è | `no` | quello della pagina |
 | C'è un valore ma nella pagina il campo non c'è | `no` | vuoto |
 
-In `annotatore` va il proprio nome.
+`annotatore` ora contiene `Claude (da verificare)`: le risposte sono state proposte da un LLM. Chi controlla una riga la corregge se serve e mette il proprio nome.
 
 **Regole**
 

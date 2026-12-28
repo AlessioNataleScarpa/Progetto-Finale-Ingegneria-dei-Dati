@@ -121,7 +121,8 @@ def main():
     si, no = (Counter(r["tabella_breve"] for r in righe) for righe in (accettati, scartati))
     for nome in TABELLE:
         print(f"{nome}: {si[nome]} righe unite, {no[nome]} scartate")
-    print(f"{len(nuovi)} film arricchiti, {len(colonne)} colonne nuove; motivi degli scarti:",
+    con_valori = sum(any(celle.values()) for celle in nuovi.values())
+    print(f"{len(nuovi)} film uniti, {con_valori} con almeno un valore nuovo, {len(colonne)} colonne nuove; motivi degli scarti:",
           dict(Counter(r["motivo"] for r in scartati)))
 
 
