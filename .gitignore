@@ -9,8 +9,13 @@ dati/esterni/*
 !dati/html/.gitkeep
 !dati/esterni/.gitkeep
 
+<<<<<<< HEAD
 # Fase 3: ambiente uv, modelli quantizzati GGUF e cache locali
 3_record_linkage/.venv/
 3_record_linkage/.models/
 3_record_linkage/.cache/
 *.gguf
+=======
+# 31 MB, si ricrea con 1_estrazione/leggi_kaggle.py
+dati/1_estratti/estratti_kaggle.csv
+>>>>>>> 710856358c76e31ca66dbe9c17135cd337326329

@@ -1,0 +1,3 @@
+regola,precision,recall,f1
+solo titolo,0.794,1.000,0.885
+titolo e conferma,1.000,0.991,0.996

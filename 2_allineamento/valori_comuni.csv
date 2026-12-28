@@ -1,0 +1,234 @@
+colonna,valore,valore_comune
+paesi,Afghanistan,AF
+paesi,Albania,AL
+paesi,Algeria,DZ
+paesi,Angola,AO
+paesi,Antarctica,AQ
+paesi,Argentina,AR
+paesi,Armenia,AM
+paesi,Aruba,AW
+paesi,Australia,AU
+paesi,Austria,AT
+paesi,Azerbaijan,AZ
+paesi,Bahamas,BS
+paesi,Bangladesh,BD
+paesi,Barbados,BB
+paesi,Belarus,BY
+paesi,Belgio,BE
+paesi,Belgium,BE
+paesi,Bermuda,BM
+paesi,Bhutan,BT
+paesi,Bolivia,BO
+paesi,Bosnia and Herzegovina,BA
+paesi,Botswana,BW
+paesi,Brazil,BR
+paesi,Brunei Darussalam,BN
+paesi,Bulgaria,BG
+paesi,Burkina Faso,BF
+paesi,Cambodia,KH
+paesi,Cameroon,CM
+paesi,Canada,CA
+paesi,Cayman Islands,KY
+paesi,Chad,TD
+paesi,Chile,CL
+paesi,China,CN
+paesi,Cina,CN
+paesi,Colombia,CO
+paesi,Congo,CD
+paesi,Corea del Sud,KR
+paesi,Costa Rica,CR
+paesi,Cote D'Ivoire,CI
+paesi,Croatia,HR
+paesi,Cuba,CU
+paesi,Cyprus,CY
+paesi,Czech Republic,CZ
+paesi,Czechoslovakia,XC
+paesi,Danimarca,DK
+paesi,Denmark,DK
+paesi,Dominican Republic,DO
+paesi,East Germany,XG
+paesi,Ecuador,EC
+paesi,Egypt,EG
+paesi,El Salvador,SV
+paesi,Estonia,EE
+paesi,Ethiopia,ET
+paesi,Finland,FI
+paesi,France,FR
+paesi,Francia,FR
+paesi,French Polynesia,PF
+paesi,French Southern Territories,TF
+paesi,Georgia,GE
+paesi,Germania,DE
+paesi,Germania Occidentale,DE
+paesi,Germany,DE
+paesi,Ghana,GH
+paesi,Giappone,JP
+paesi,Gibraltar,GI
+paesi,Gran Bretagna,GB
+paesi,Grecia,GR
+paesi,Greece,GR
+paesi,Guatemala,GT
+paesi,Guinea,GN
+paesi,Honduras,HN
+paesi,Hong Kong,HK
+paesi,Hungary,HU
+paesi,Iceland,IS
+paesi,India,IN
+paesi,Indonesia,ID
+paesi,Iran,IR
+paesi,Iraq,IQ
+paesi,Ireland,IE
+paesi,Irlanda,IE
+paesi,Israel,IL
+paesi,Israele,IL
+paesi,Italia,IT
+paesi,Italy,IT
+paesi,Jamaica,JM
+paesi,Japan,JP
+paesi,Jordan,JO
+paesi,Jugoslavia,YU
+paesi,Kazakhstan,KZ
+paesi,Kenya,KE
+paesi,Kuwait,KW
+paesi,Kyrgyz Republic,KG
+paesi,Lao People's Democratic Republic,LA
+paesi,Latvia,LV
+paesi,Lebanon,LB
+paesi,Liberia,LR
+paesi,Libyan Arab Jamahiriya,LY
+paesi,Liechtenstein,LI
+paesi,Lithuania,LT
+paesi,Luxembourg,LU
+paesi,Macao,MO
+paesi,Macedonia,MK
+paesi,Madagascar,MG
+paesi,Malaysia,MY
+paesi,Mali,ML
+paesi,Malta,MT
+paesi,Martinique,MQ
+paesi,Mauritania,MR
+paesi,Messico,MX
+paesi,Mexico,MX
+paesi,Moldova,MD
+paesi,Monaco,MC
+paesi,Mongolia,MN
+paesi,Montenegro,ME
+paesi,Morocco,MA
+paesi,Myanmar,MM
+paesi,Namibia,NA
+paesi,Nepal,NP
+paesi,Netherlands,NL
+paesi,Netherlands Antilles,AN
+paesi,New Zealand,NZ
+paesi,Nicaragua,NI
+paesi,Nigeria,NG
+paesi,North Korea,KP
+paesi,Norway,NO
+paesi,Nuova Zelanda,NZ
+paesi,Pakistan,PK
+paesi,Palestinian Territory,PS
+paesi,Panama,PA
+paesi,Papua New Guinea,PG
+paesi,Paraguay,PY
+paesi,Peru,PE
+paesi,Philippines,PH
+paesi,Poland,PL
+paesi,Polonia,PL
+paesi,Portogallo,PT
+paesi,Portugal,PT
+paesi,Puerto Rico,PR
+paesi,Qatar,QA
+paesi,Regno Unito,GB
+paesi,Repubblica Ceca,CZ
+paesi,Romania,RO
+paesi,Russia,RU
+paesi,Rwanda,RW
+paesi,Samoa,WS
+paesi,Saudi Arabia,SA
+paesi,Senegal,SN
+paesi,Serbia,RS
+paesi,Serbia and Montenegro,CS
+paesi,Singapore,SG
+paesi,Slovakia,SK
+paesi,Slovenia,SI
+paesi,Somalia,SO
+paesi,South Africa,ZA
+paesi,South Korea,KR
+paesi,Soviet Union,SU
+paesi,Spagna,ES
+paesi,Spain,ES
+paesi,Sri Lanka,LK
+paesi,Svezia,SE
+paesi,Svizzera,CH
+paesi,Sweden,SE
+paesi,Switzerland,CH
+paesi,Syrian Arab Republic,SY
+paesi,Taiwan,TW
+paesi,Tajikistan,TJ
+paesi,Tanzania,TZ
+paesi,Thailand,TH
+paesi,Trinidad and Tobago,TT
+paesi,Tunisia,TN
+paesi,Turchia,TR
+paesi,Turkey,TR
+paesi,URSS,SU
+paesi,USA,US
+paesi,Uganda,UG
+paesi,Ukraine,UA
+paesi,Ungheria,HU
+paesi,United Arab Emirates,AE
+paesi,United Kingdom,GB
+paesi,United States Minor Outlying Islands,UM
+paesi,United States of America,US
+paesi,Uruguay,UY
+paesi,Uzbekistan,UZ
+paesi,Venezuela,VE
+paesi,Vietnam,VN
+paesi,Yugoslavia,YU
+paesi,Zimbabwe,ZW
+generi,Action,Azione
+generi,Adventure,Avventura
+generi,Animation,Animazione
+generi,Animazione,Animazione
+generi,Anime,Animazione
+generi,Arti-marziali,Azione
+generi,Avventura,Avventura
+generi,Azione,Azione
+generi,Biografico,Biografico
+generi,Comedy,Commedia
+generi,Comico,Commedia
+generi,Commedia,Commedia
+generi,Crime,Poliziesco
+generi,Documentario,Documentario
+generi,Documentary,Documentario
+generi,Drama,Drammatico
+generi,Drammatico,Drammatico
+generi,Episodi,
+generi,Erotico,Erotico
+generi,Family,Famiglia
+generi,Fantascienza,Fantascienza
+generi,Fantastico,Fantastico
+generi,Fantasy,Fantastico
+generi,Favola,Famiglia
+generi,Foreign,
+generi,Giallo,Giallo
+generi,Guerra,Guerra
+generi,History,Storico
+generi,Horror,Horror
+generi,Music,Musicale
+generi,Musicale,Musicale
+generi,Mystery,Giallo
+generi,Noir,Noir
+generi,Parodia,Commedia
+generi,Poliziesco,Poliziesco
+generi,Ragazzi,Famiglia
+generi,Religioso,Religioso
+generi,Romance,Sentimentale
+generi,Romantico,Sentimentale
+generi,Science Fiction,Fantascienza
+generi,Sentimentale,Sentimentale
+generi,Storico,Storico
+generi,TV Movie,
+generi,Thriller,Thriller
+generi,War,Guerra
+generi,Western,Western

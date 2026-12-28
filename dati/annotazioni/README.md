@@ -34,4 +34,31 @@ Per ogni colonna:
 - **precision:** corretti / celle in cui il wrapper ha estratto un valore;
 - **recall:** corretti / celle in cui la pagina ha il campo.
 
-Una cella vuota con esito `ok` non entra in nessuno dei due conti.
+Una cella vuota con esito `ok` non entra in nessuno dei due conti. Il calcolo lo fa `python 1_estrazione/valuta_estrazione.py`, anche con il file compilato a metà.
+
+## `ann_mapping.csv`: ogni colonna è finita al posto giusto?
+
+59 righe, una per colonna di ogni sorgente. `colonna_comune` è la risposta proposta da un LLM (Claude), vuota se la colonna non ha corrispondenza. Chi controlla la corregge se serve e scrive il proprio nome in `verificato_da`.
+
+## `ann_coppie.csv`: sono lo stesso film?
+
+300 coppie, 180 difficili. `match_proposto` (1 = stesso film, 0 = film diversi) viene da un LLM (Claude). Per ogni riga si aprono `url_a` e `url_b`, si scrive la propria risposta in `match` e il proprio nome in `verificato_da`.
+
+- Coprite `match_proposto` mentre decidete: altrimenti si finisce per copiarlo.
+- Remake, seguiti e parti diverse di una saga sono film **diversi**.
+- Riedizioni e versioni di durata diversa dello stesso film sono lo **stesso** film.
+- Cominciate dalle righe con una `nota`: sono quelle con più dubbi.
+
+Le coppie sono state scelte con `3_record_linkage/campione_coppie.py`.
+
+## `ann_tabelle.csv`: questa tabella di Wikipedia si può unire ai film?
+
+70 righe: 7 query, prime 10 tabelle. Si guardano `altre_colonne`, `righe_di_esempio` e, se serve, `url`; in `sensato` va 1 o 0 e in `verificato_da` il proprio nome. `sensato_proposto` e `motivo` vengono da un LLM (Claude).
+
+- 1 se la riga di Wikipedia che si unisce a un film parla **di quel film**.
+- 0 se ha solo gli stessi numeri, o le stesse persone in altri film.
+- La pagina online può essere cambiata rispetto al dump: vale il dump.
+
+## `ann_join.csv`: la riga è finita sul film giusto?
+
+120 abbinamenti con lo stesso titolo, 60 uniti e 60 scartati dal programma (`unito`). In `corretto` va 1 se la riga di Wikipedia e il film sono la stessa opera, altrimenti 0. `corretto_proposto` viene da un LLM (Claude). Sono scelti da `4_arricchimento/campione_join.py`.

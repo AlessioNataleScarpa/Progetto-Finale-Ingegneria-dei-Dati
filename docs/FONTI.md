@@ -5,7 +5,7 @@
 | **The Movies Dataset** (Rounak Banik, versione 7) | [Kaggle](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset) | **CC0: Public Domain**, letta nei metadati ufficiali di Kaggle il 28/12/2026 |
 | **ComingSoon** | [comingsoon.it](https://www.comingsoon.it) | nessuna licenza aperta; robots.txt permette le schede film; nessun divieto di estrazione trovato |
 | **Movieplayer** | [movieplayer.it](https://movieplayer.it) | come sopra |
-| **Tabelle di Wikipedia** (dataset `tables` del progetto Mentor) | [GitLab](https://gitlab.com/Rm3UofA/Mentor/Datasets) | fornito dal docente; i testi di Wikipedia sono CC BY-SA |
+| **Tabelle di Wikipedia** (dataset `tables` del progetto Mentor) | [GitLab](https://gitlab.com/Rm3UofA/Mentor/Datasets) | fornito dal docente; i testi di Wikipedia sono CC BY-SA. Le 59 tabelle in `dati/4_finali/tabelle_wikipedia.jsonl` e le colonne `__wikipedia_` ne sono un estratto, con la stessa licenza |
 
 Il dataset Kaggle raccoglie dati di TMDB. Attribuzione richiesta da TMDB: *This product uses the TMDb API but is not endorsed or certified by TMDb.*
 
