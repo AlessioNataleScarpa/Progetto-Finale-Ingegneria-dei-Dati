@@ -1,0 +1,16 @@
+target/
+/data/
+/index/
+/toy-index/
+/lucene-index/
+frontend/dist/
+*.tar.gz
+*.json.gz
+.idea/
+*.iml
+.vscode/
+.DS_Store
+__pycache__/
+node_modules/
+/local-docs/
+/presentation/

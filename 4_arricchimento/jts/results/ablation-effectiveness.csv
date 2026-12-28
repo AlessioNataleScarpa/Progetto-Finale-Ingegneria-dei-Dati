@@ -1,0 +1,4 @@
+variant,queriesWithResults,containmentAt1GE50,containmentAt1Eq100,overlapAt1Median,containmentAt1Median,jaccardAt1Median,jaccardAt1Mean,headerAgreementAt1,normalizedHeaderAgreementAt1
+MergeList,0.941,0.59,0.284,5,70,25,37.29702444208289,0.6056074766355141,0.6679127725856698
+MergeList-SmallCol,0.941,0.59,0.284,5,70,33,45.50797024442083,0.6451612903225806,0.7009925558312655
+MergeList-SmallCol-SameType,0.941,0.59,0.2835,5,70,34,45.51275239107333,0.6466212027278363,0.7030378177309361
