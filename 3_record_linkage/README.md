@@ -1,6 +1,5 @@
 # Fase 3: Record Linkage (Blocking, Regole, ComEM System One & Gemma 4 31B)
 
-<<<<<<< HEAD
 Implementazione della Fase 3 (Slide 6 & Slide 8) per il dominio **Film**.
 
 - **Legge:** `dati/2_allineati/allineati_*.csv` (schema mediato a 16 colonne)
@@ -146,4 +145,4 @@ Regola: **al massimo un record per sorgente** in ogni film.
 `integrata.csv` ha 40.165 film: 350 in tre sorgenti, 639 in due, gli altri in una sola (quasi tutti solo in Kaggle). Ogni colonna è divisa per sorgente (`durata_min__comingsoon`, `durata_min__kaggle`): nessuna fusione, e la provenienza è nel nome.
 
 **Dopo la verifica delle etichette** si rilanciano i passi 2 e 3: il metodo appreso si allena su quelle.
->>>>>>> 710856358c76e31ca66dbe9c17135cd337326329
+
