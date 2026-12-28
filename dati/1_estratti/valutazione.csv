@@ -1,0 +1,33 @@
+sito,colonna,corretti,estratti,presenti,precision,recall
+comingsoon,Titolo,25,25,25,1.000,1.000
+comingsoon,TOTALE,342,342,351,1.000,0.974
+comingsoon,Titolo originale,14,14,23,1.000,0.609
+comingsoon,Data di uscita,10,10,10,1.000,1.000
+comingsoon,Genere,25,25,25,1.000,1.000
+comingsoon,Anno,25,25,25,1.000,1.000
+comingsoon,Regia,25,25,25,1.000,1.000
+comingsoon,Attori,24,24,24,1.000,1.000
+comingsoon,Paese,25,25,25,1.000,1.000
+comingsoon,Durata,25,25,25,1.000,1.000
+comingsoon,Distribuzione,23,23,23,1.000,1.000
+comingsoon,Sceneggiatura,25,25,25,1.000,1.000
+comingsoon,Fotografia,24,24,24,1.000,1.000
+comingsoon,Montaggio,24,24,24,1.000,1.000
+comingsoon,Musiche,24,24,24,1.000,1.000
+comingsoon,Produzione,24,24,24,1.000,1.000
+movieplayer,Titolo,25,25,25,1.000,1.000
+movieplayer,TOTALE,295,295,295,1.000,1.000
+movieplayer,Titolo originale,13,13,13,1.000,1.000
+movieplayer,Titolo internazionale,0,0,0,,
+movieplayer,Data di uscita,25,25,25,1.000,1.000
+movieplayer,Genere,25,25,25,1.000,1.000
+movieplayer,Anno,25,25,25,1.000,1.000
+movieplayer,Regia,25,25,25,1.000,1.000
+movieplayer,Paese,25,25,25,1.000,1.000
+movieplayer,Durata,24,24,24,1.000,1.000
+movieplayer,Distribuzione,21,21,21,1.000,1.000
+movieplayer,Cast,25,25,25,1.000,1.000
+movieplayer,Budget,10,10,10,1.000,1.000
+movieplayer,Incassi in italia,17,17,17,1.000,1.000
+movieplayer,Incassi in USA,20,20,20,1.000,1.000
+movieplayer,Incassi internazionali,15,15,15,1.000,1.000

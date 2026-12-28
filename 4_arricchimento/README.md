@@ -19,7 +19,7 @@ Ogni query è una colonna della tabella integrata. L'indice invertito dice, per 
 |---|---|---|---|
 | titolo inglese | 962 | 9 | 98% |
 | titolo inglese, solo animazione | 84 | 9 | 100% |
-| titolo italiano | 896 | 9 | 100% |
+| titolo italiano | 895 | 9 | 100% |
 | titolo originale, film italiani | 1.375 | 10 | 100% |
 | regia | 613 | 0 | 66% |
 | musiche | 332 | 0 | 63% |
@@ -63,10 +63,10 @@ Il modello piccolo dice quasi sempre sì, anche all'Eurovision. Funziona invece 
 | Oscar al miglior film | 56 | cerimonia, chi l'ha consegnato |
 | Film di supereroi americani | 152 | editore del fumetto, incassi mondiali |
 | David di Donatello al miglior film | 64 | titolo inglese |
-| Film in 3D | 354 | tecnica di ripresa, formato |
+| Film in 3D | 348 | tecnica di ripresa, formato |
 | Film animati al computer | 155 | studio, paese |
 
-In tutto 915 film arricchiti e 11 colonne nuove. La tabella finale ha 40.165 film e 54 colonne.
+In tutto 909 film arricchiti e 11 colonne nuove. Altri 6 film si uniscono alla tabella dei film 3D, ma lì le loro celle sono vuote: non sono contati. La tabella finale ha 40.165 film e 54 colonne.
 
 **Il titolo uguale non basta.** *Titanic* esiste del 1996 e del 1997. La riga si unisce solo se c'è una conferma:
 
