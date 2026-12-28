@@ -1,0 +1,10 @@
+{
+  "tables" : 550271,
+  "columns" : 2343639,
+  "threads" : 4,
+  "indexingSeconds" : 261.3861306,
+  "forceMergeSeconds" : 34.1409583,
+  "indexBytes" : 676492172,
+  "normalizer" : "standard",
+  "minDistinct" : 1
+}
