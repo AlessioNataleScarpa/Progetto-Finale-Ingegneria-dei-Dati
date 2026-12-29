@@ -25,11 +25,13 @@ Dump Wikipedia ─────────► 4_arricchimento (HW5) ─► dati/
 
 `comune/` contiene le funzioni usate da più fasi: lettura dei CSV e accesso al modello locale.
 
-**Relazione e slide:** [Relazione.pdf](docs/relazione/Relazione.pdf) ([Word](docs/relazione/Relazione.docx)), [Slide.pptx](docs/slide/Slide.pptx).
+**Relazione e slide:** [Relazione.pdf](docs/relazione/Relazione.pdf) ([Word](docs/relazione/Relazione.docx)), [Slide.pptx](docs/slide/Slide.pptx) ([PDF](docs/slide/Slide.pdf)).
+
+**Da fare a mano:** controllare le etichette con la [pagina di verifica](verifica/README.md).
 
 **Chi fa cosa:** [docs/COMPITI.md](docs/COMPITI.md). **Fonti e licenze:** [docs/FONTI.md](docs/FONTI.md).
 
-Le fasi **si parlano solo tramite i CSV in `dati/`**: ognuna legge la cartella della precedente e scrive nella propria. Il formato dei file è in [docs/PROPOSTA_COLONNE_E_CSV.md](docs/PROPOSTA_COLONNE_E_CSV.md) (bozza da approvare).
+Le fasi **si parlano solo tramite i CSV in `dati/`**: ognuna legge la cartella della precedente e scrive nella propria. Il formato dei file è in [docs/PROPOSTA_COLONNE_E_CSV.md](docs/PROPOSTA_COLONNE_E_CSV.md).
 
 ## Avvio
 
@@ -51,10 +53,11 @@ python 1_estrazione/valuta_estrazione.py
 python 2_allineamento/valuta_allineamento.py
 python 3_record_linkage/blocking.py
 python 3_record_linkage/valuta_linkage.py
+python 3_record_linkage/valuta_gemini.py
 python 3_record_linkage/integra.py
 python 4_arricchimento/arricchisci.py
 python 4_arricchimento/valuta_arricchimento.py
-python -m pytest 1_estrazione 2_allineamento 3_record_linkage/test_linkage.py 4_arricchimento
+python -m pytest 1_estrazione 2_allineamento 3_record_linkage/test_linkage.py 4_arricchimento verifica
 ```
 
 Le risposte del modello sono già registrate in `dati/llm/chiamate.jsonl`. Se cambiano le etichette o i dati, può servire Ollama per le domande nuove ([istruzioni](2_allineamento/README.md#rifare-le-chiamate-al-modello)).

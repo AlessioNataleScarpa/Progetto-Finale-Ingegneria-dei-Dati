@@ -1,0 +1,7 @@
+modo,coppie,quante,precision,recall,f1
+"una sorgente alla volta, un solo film",tutte,300,1.000,1.000,1.000
+"una sorgente alla volta, un solo film",difficili,180,1.000,1.000,1.000
+"sorgenti insieme, un solo film",tutte,300,1.000,0.824,0.904
+"sorgenti insieme, un solo film",difficili,180,1.000,0.842,0.914
+"sorgenti insieme, più film",tutte,300,1.000,1.000,1.000
+"sorgenti insieme, più film",difficili,180,1.000,1.000,1.000

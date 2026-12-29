@@ -1,8 +1,8 @@
-# Proposta: colonne comuni e formato dei CSV
+# Colonne comuni e formato dei CSV
 
-Progetto finale di Ingegneria dei Dati, dominio **Film (fino al 2016)**. Bozza del 28/12/2026, da approvare nel gruppo.
+Progetto finale di Ingegneria dei Dati, dominio **Film (fino al 2016)**.
 
-**A cosa serve:** se decidiamo ora quali file passa ogni fase alla successiva, possiamo lavorare in parallelo e alla fine i pezzi si incastrano.
+**A cosa serve:** dice quali file passa ogni fase alla successiva, così ogni fase si può rifare da sola.
 
 ## 1. Sorgenti
 

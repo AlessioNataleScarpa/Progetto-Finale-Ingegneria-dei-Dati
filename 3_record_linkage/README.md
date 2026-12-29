@@ -59,7 +59,20 @@ Regola: **al massimo un record per sorgente** in ogni film.
 
 ## Implementazione alternativa (`record_linkage/`)
 
-Un secondo record linkage, scritto da Alessio Scarpa, con altri modelli. **La tabella integrata, la fase 4 e la relazione usano la versione descritta sopra**, non questa.
+Un secondo record linkage, scritto da Alessio Scarpa, con altri modelli. **La tabella integrata e la fase 4 usano la versione descritta sopra**, non questa; la relazione lo riporta come secondo esperimento.
+
+**Risultati di `gemini-decision-2`** sulle stesse 300 coppie, con i primi 4 candidati del nostro blocking (`python 3_record_linkage/valuta_gemini.py`, senza rete né chiave):
+
+| Che cosa vede e quanti ne sceglie | Precision | Recall | F1 | F1 difficili |
+|---|---|---|---|---|
+| una sorgente alla volta, un solo film | 1,000 | 1,000 | 1,000 | 1,000 |
+| sorgenti insieme, un solo film | 1,000 | 0,824 | 0,904 | 0,914 |
+| sorgenti insieme, più film | 1,000 | 1,000 | 1,000 | 1,000 |
+
+- **Perché la riga centrale perde match:** *Il Gladiatore* è sia su Movieplayer (0,559) sia su Kaggle (0,438), ma il modello può sceglierne uno solo. Vale per i preset `gemini_selecting_only` e `comem_system_one`; il preset `_multi` risolve.
+- **1,000 non vuol dire perfetto:** le etichette sono proposte da un altro LLM e non ancora verificate. Vuol dire che i due modelli concordano.
+- **Costo:** 804 chiamate, 583.721 token in ingresso, 0 euro con la chiave gratuita (50.000 token al minuto). Le risposte sono in `dati/llm/gemini_linkage.jsonl`.
+- **Non misurati:** `clef-flash` (non scaricato) e `gemma-4-31b-it` (servizio non disponibile a ogni tentativo).
 
 > **Attenzione:** senza opzioni, `esegui_linkage.py` sovrascrive `coppie.csv`, `entita.csv` e `integrata.csv` in `dati/3_integrati/`, e `genera_campione_annotazione.py` sovrascrive `dati/annotazioni/ann_coppie.csv`. I comandi qui sotto scrivono invece in `.cache/`, che Git ignora. `valuta.py` legge solo i `coppie.csv` prodotti da `esegui_linkage.py` e solo le righe con la colonna `match` compilata.
 

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Verifica etichette</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17142a);--pan:light-dark(#f0eff5,#241f3d);--ink:light-dark(#1b1830,#f1eff9);--sub:light-dark(#5b5870,#b5b0cb);--lin:light-dark(#d9d7e3,#3d3660);--blu:light-dark(#1b6ccb,#6db1ff);--sublu:light-dark(#fff,#0f1830);--ora:light-dark(#b8430c,#ff9a62)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,"Segoe UI",system-ui,sans-serif}
+header{background:#2b2440;color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+h1{font-size:22px;margin:0;margin-right:auto}h2{font-size:26px;line-height:1.2;margin:0 0 6px}h3{font-size:18px;margin:0 0 8px}
+main{max-width:1080px;margin:auto;padding:22px 20px 60px}
+button,select,input[type=text]{font:inherit;color:inherit;min-height:44px;border-radius:8px;border:1px solid var(--lin);background:var(--bg);padding:8px 16px}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}header button{background:#fff;color:#2b2440;border:0;font-weight:700}
+.si{background:var(--blu);color:var(--sublu);border-color:var(--blu);font-weight:700}
+.scelta{outline:3px solid var(--ora);outline-offset:2px}
+:focus-visible{outline:3px solid var(--ora);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}nav button[aria-current=true]{background:#2b2440;color:#fff;border-color:#2b2440}
+.reg{color:var(--sub);max-width:75ch;margin:0 0 18px}
+.due th{white-space:nowrap;padding-right:16px}.due th,.due td{padding-block:4px}.due{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.pan{background:var(--pan);border-radius:10px;padding:16px 18px;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:7px 10px 7px 0;border-bottom:1px solid var(--lin)}
+th{color:var(--sub);font-weight:400}.camp th{width:26%}.camp td:last-child{width:210px;padding-right:0}.camp button{min-height:36px;padding:4px 12px}.scroll{overflow-x:auto}
+.vuoto{color:var(--sub);font-style:italic}.sbag{background:color-mix(in srgb,var(--ora) 14%,transparent)}
+.az{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 0;align-items:center}
+.avv{border:2px solid var(--ora);border-radius:10px;padding:14px 18px;margin-top:18px}.avv p{margin:0 0 10px}
+a{color:var(--blu)}a.apri{display:inline-block;font-weight:700;padding:10px 0}
+small{color:var(--sub);font-size:15px}.fine{font-size:20px}label{display:inline-flex;gap:8px;align-items:center}
+ul{padding-left:20px}[hidden]{display:none!important}
+@media(max-width:620px){.camp tr{display:grid;padding:8px 0;border-bottom:1px solid var(--lin)}.camp th,.camp td,.camp td:last-child{border:0;padding:2px 0;width:auto}}
+</style>
+</head>
+<body>
+<header><h1>Verifica etichette</h1><span id="tot"></span><button id="scarica" hidden>Scarica le mie risposte</button></header>
+<main id="app"></main>
+<script>
+const D = /*DATI*/null;
+const $ = i => document.getElementById(i), app = $('app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const link = (u, t) => /^https?:\/\//.test(u) ? `<a class="apri" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>` : '';
+const val = v => v === '' ? '<span class="vuoto">vuoto</span>' : esc(v);
+const SITO = {comingsoon: 'ComingSoon', movieplayer: 'Movieplayer', kaggle: 'Kaggle'};
+const ETI = {titolo_it: 'Titolo italiano', titolo_originale: 'Titolo originale', titolo_en: 'Titolo inglese', anno: 'Anno', regia: 'Regia', cast: 'Cast', durata_min: 'Durata (min)', paesi: 'Paesi', generi: 'Generi', titolo: 'Titoli'};
+const SEZ = {
+  estrazione: ['Pagine', 'Il programma ha letto bene la pagina?', 'Apri la pagina del film e confronta i 15 campi. Conta quello che scrive il sito, anche se è sbagliato. «Vuoto» è giusto se nella pagina il campo non c\'è. Guarda solo la scheda di quel film e la sua testata, non i riquadri laterali su altri film. Nel cast, chi dirige non conta. Le liste usano | al posto delle virgole.'],
+  mapping: ['Colonne', 'La colonna è finita al posto giusto?', 'Ogni colonna delle sorgenti va in una delle 16 colonne comuni, oppure in nessuna. In una sorgente, due colonne non possono finire nella stessa colonna comune.'],
+  coppie: ['Coppie', 'Sono lo stesso film?', 'Remake, seguiti e parti diverse di una saga sono film diversi. Riedizioni e versioni di durata diversa sono lo stesso film. Titoli in lingue diverse possono indicare lo stesso film. Se hai dubbi, apri le due pagine.'],
+  tabelle: ['Tabelle', 'Questa tabella di Wikipedia si può unire ai film?', 'Sì se la riga che si unisce a un film parla proprio di quel film. No se ha solo gli stessi numeri, o le stesse persone in altri film. La pagina online può essere cambiata: valgono le righe mostrate qui.'],
+  join: ['Abbinamenti', 'La riga di Wikipedia parla di questo film?', 'Il titolo è uguale, ma può essere un remake o un altro film con lo stesso nome. Controlla anno e regia. Uno scarto di un anno è normale: gli elenchi dei premi usano spesso l\'anno della cerimonia.'],
+};
+let chi = null, R = {}, sez = 'estrazione', pos = 0, tutti = false, avviso = null, bozza = null, aperta = new Set();
+const chiave = () => 'verifica-film:' + chi;
+const salva = () => { try { localStorage.setItem(chiave(), JSON.stringify(R)); } catch { $('tot').textContent = 'ATTENZIONE: il browser non salva. Scarica spesso le risposte.'; } };
+const leggi = () => { try { return JSON.parse(localStorage.getItem(chiave())) || {}; } catch { return {}; } };
+const lista = s => D.casi[s].filter(c => tutti || c.chi === D.nomi.indexOf(chi));
+const data = (s, id) => R[s]?.[id];
+const fatti = s => lista(s).filter(c => data(s, c.id) !== undefined).length;
+const uguali = (a, b) => { const k = o => typeof o === 'object' ? JSON.stringify(Object.entries(o).sort()) : String(o); return k(a) === k(b); };
+
+function vai(s, p) {
+  sez = s; avviso = null; bozza = null; const l = lista(s);
+  if (p === undefined) { p = l.findIndex(c => data(s, c.id) === undefined); if (p < 0) p = l.length; }
+  pos = Math.max(0, Math.min(p, l.length)); disegna(); scrollTo(0, 0);
+}
+function rispondi(v, sicuro) {
+  const c = lista(sez)[pos];
+  if (!sicuro && !uguali(v, c.proposta)) { avviso = v; disegna(); $('avviso').scrollIntoView({block: 'nearest'}); $('avviso').querySelector('button').focus(); return; }
+  (R[sez] ??= {})[c.id] = v; salva(); vai(sez, pos + 1);
+}
+const dico = v => sez === 'mapping' ? (v || 'nessuna colonna') : sez === 'coppie' ? (v ? 'stesso film' : 'film diversi') : (v ? 'sì' : 'no');
+
+function casella(c) {
+  const r = avviso ?? data(sez, c.id), due = (a, b) => `<div class="az"><button class="si ${r === 1 ? 'scelta' : ''}" data-v="1">${a}</button><button class="si ${r === 0 ? 'scelta' : ''}" data-v="0">${b}</button><small>Tasti 1 e 2</small></div>`;
+  const righe = o => Object.entries(o).filter(([k]) => ETI[k]).map(([k, v]) => `<tr><th>${ETI[k]}</th><td>${val(v)}</td></tr>`).join('');
+  if (sez === 'estrazione') {
+    bozza ??= {...(r || {})};
+    return `${link(c.url, '1. Apri la pagina su ' + SITO[c.id.split(':')[0]])}<table class="camp"><tbody>${c.campi.map(([k, v], i) => {
+      const s = k in bozza; return `<tr class="${s ? 'sbag' : ''}"><th>${esc(k)}</th><td>${val(v)}${s ? `<br><label for="v${i}">Nella pagina c'è scritto:</label> <input type="text" id="v${i}" data-k="${esc(k)}" value="${esc(bozza[k])}" placeholder="niente"><br><small>Lascia vuoto se il campo non c'è.</small>` : ''}</td><td><button data-s="${esc(k)}">${s ? 'Annulla' : 'È sbagliato'}</button></td></tr>`; }).join('')}</tbody></table>
+      <div class="az"><button class="si" id="ok" ${aperta.has(c.id) || r ? '' : 'disabled'}>2. Ho controllato, vai avanti</button>${aperta.has(c.id) || r ? '' : '<small id="prima">Prima apri la pagina.</small>'}</div>`;
+  }
+  if (sez === 'mapping') {
+    const ora = r ?? c.proposta, presa = Object.fromEntries(D.casi.mapping.filter(x => x.sorgente === c.sorgente && x.id !== c.id).map(x => [data('mapping', x.id) ?? x.proposta, x.colonna]));
+    return `<div class="due"><div class="pan"><h3>${SITO[c.sorgente]}: ${esc(c.colonna)}</h3><small>Esempi di valori</small><ul>${c.esempi.map(e => `<li>${esc(e)}</li>`).join('')}</ul></div>
+      <div class="pan"><h3><label for="col">Colonna comune</label></h3><select id="col" style="width:100%"><option value="">nessuna</option>${Object.keys(D.schema).map(k => `<option value="${k}" ${k === ora ? 'selected' : ''}>${k}${presa[k] ? ' (già usata da ' + esc(presa[k]) + ')' : ''}</option>`).join('')}</select><p id="desc">${esc(D.schema[ora] || 'La colonna non entra nello schema comune.')}</p>${c.motivo ? `<small>Nota di Claude: ${esc(c.motivo)}</small>` : ''}</div></div>
+      <div class="az"><button class="si" id="ok">Confermo questa colonna</button></div>`;
+  }
+  if (sez === 'coppie') return `<div class="due">${[c.a, c.b].map(f => `<div class="pan"><h3>${SITO[f.sorgente]}</h3><table>${righe(f)}</table>${link(f.url, 'Apri la pagina')}</div>`).join('')}</div>${due('Stesso film', 'Film diversi')}`;
+  if (sez === 'tabelle') return `<p>Cerchiamo <b>${esc(c.cerca)}</b> e li troviamo nella colonna <b>${esc(c.colonna)}</b> della tabella <b>${esc(c.pagina)}</b>. Due righe d'esempio:</p><div class="scroll pan"><table><tr>${[c.colonna, ...c.altre].map(h => `<th>${esc(h)}</th>`).join('')}</tr>${c.righe.map(x => `<tr>${x.map(v => `<td>${val(v)}</td>`).join('')}</tr>`).join('')}</table></div>${link(c.url, 'Apri la pagina di Wikipedia')}${due('Sì, parla di quel film', 'No')}`;
+  return `<div class="due"><div class="pan"><h3>Riga di Wikipedia</h3><small>${esc(c.pagina)}</small><table>${c.riga.map(([h, v]) => `<tr><th>${esc(h)}</th><td>${val(v)}</td></tr>`).join('')}</table>${link(c.url, 'Apri la pagina di Wikipedia')}</div><div class="pan"><h3>Il nostro film</h3><table>${righe(c.film)}</table></div></div>${due('Sì, è questo film', 'No, è un altro')}`;
+}
+function contrasto(c) {
+  if (avviso === null) return '';
+  let testo;
+  if (sez === 'estrazione') {
+    const campi = [...new Set([...Object.keys(avviso), ...Object.keys(c.proposta)])].filter(k => avviso[k] !== c.proposta[k]);
+    testo = campi.map(k => `<p><b>${esc(k)}</b>: per Claude ${k in c.proposta ? `il valore è sbagliato e nella pagina c'è «${esc(c.proposta[k])}»${k === 'Titolo originale' ? ' (nella testata, sotto o accanto al titolo)' : ''}` : 'il valore letto è giusto'}. Tu hai detto ${k in avviso ? (avviso[k] ? `«${esc(avviso[k])}»` : 'che il campo non c\'è') : 'che è giusto'}.</p>`).join('');
+  } else testo = `<p>Tu dici <b>${esc(dico(avviso))}</b>, Claude aveva proposto <b>${esc(dico(c.proposta))}</b>.${c.motivo ? ' Motivo: ' + esc(c.motivo) + '.' : ''}</p>`;
+  return `<div class="avv" id="avviso" role="alert"><h3>Non siamo d'accordo: ricontrolla</h3>${testo}<div class="az" style="margin:0"><button id="mia">Tengo la mia risposta</button><button id="sua">Ha ragione Claude</button></div></div>`;
+}
+function inizio() {
+  $('scarica').hidden = true; $('tot').textContent = '';
+  app.innerHTML = `<h2>Chi sei?</h2><p class="reg">Le etichette del progetto sono state proposte da Claude: ora una persona deve controllarle. A ognuno tocca un terzo dei casi di ogni fase. Usa Chrome, Edge o Firefox, non l'anteprima di WhatsApp. Le risposte si salvano da sole in questo browser: puoi chiudere e riprendere quando vuoi, sullo stesso computer. Alla fine scarichi un file e lo mandi ad Alessio Pecilli.</p>
+    <div class="az">${D.nomi.map(n => `<button class="si" data-n="${esc(n)}">${esc(n)}</button>`).join('')}</div>`;
+  app.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { chi = b.dataset.n; R = leggi(); vai('estrazione'); });
+}
+function disegna() {
+  const l = lista(sez), c = l[pos], [, titolo, regole] = SEZ[sez], somma = f => Object.keys(SEZ).reduce((t, s) => t + f(s), 0);
+  $('tot').textContent = `${chi}: ${somma(fatti)} di ${somma(s => lista(s).length)} fatti`; $('scarica').hidden = false;
+  const prossima = Object.keys(SEZ).find(s => fatti(s) < lista(s).length);
+  app.innerHTML = `<nav aria-label="Fasi">${Object.entries(SEZ).map(([s, [n]]) => `<button data-z="${s}" aria-current="${s === sez}">${n} ${fatti(s)}/${lista(s).length}</button>`).join('')}</nav>` + (c
+    ? `<h2>${titolo}</h2><p class="reg">${regole}</p>${casella(c)}${contrasto(c)}<div class="az"><button id="ind" ${pos ? '' : 'disabled'}>Indietro</button><button id="salta">Salta, ci torno dopo</button><small>${pos + 1} di ${l.length}${data(sez, c.id) !== undefined ? ', già fatto: puoi cambiare risposta' : ''}</small></div>`
+    : `<h2>${fatti(sez) === l.length ? 'Fase finita' : `Ne hai saltati ${l.length - fatti(sez)}`}</h2><p class="fine">${prossima ? '' : 'Hai finito tutto. Scarica le risposte con il pulsante in alto e manda il file ad Alessio Pecilli.'}</p><div class="az">${prossima ? '<button class="si" id="avanti">Continua</button>' : ''}<button id="ind">Indietro</button></div>`)
+    + `<p style="margin-top:34px"><label><input type="checkbox" id="tutti" ${tutti ? 'checked' : ''}> Mostra anche i casi degli altri</label></p><p><button id="cambia">Cambia persona</button> <label>Riprendi da un file scaricato: <input type="file" id="carica" accept=".json"></label> <small id="esito" role="status"></small></p>`;
+  const on = (i, f) => { const e = $(i); if (e) e.onclick = f; };
+  app.querySelectorAll('[data-z]').forEach(b => b.onclick = () => vai(b.dataset.z));
+  app.querySelectorAll('[data-v]').forEach(b => b.onclick = () => rispondi(+b.dataset.v));
+  app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { const k = b.dataset.s; avviso = null; if (k in bozza) delete bozza[k]; else bozza[k] = ''; disegna(); app.querySelector(`[data-k="${CSS.escape(k)}"]`)?.focus(); });
+  app.querySelectorAll('[data-k]').forEach(i => i.oninput = () => { bozza[i.dataset.k] = i.value; });
+  if (sez === 'estrazione' && c) app.querySelector('a.apri').onclick = () => { aperta.add(c.id); $('ok').disabled = false; if ($('prima')) $('prima').hidden = true; };
+  if ($('col')) $('col').onchange = e => { $('desc').textContent = D.schema[e.target.value] || 'La colonna non entra nello schema comune.'; };
+  on('ok', () => {
+    if (sez === 'mapping') return rispondi($('col').value);
+    const v = Object.fromEntries(Object.entries(bozza).map(([k, x]) => [k, x.trim()])), estratti = Object.fromEntries(c.campi), strano = Object.keys(v).find(k => v[k] === estratti[k]);
+    if (strano) { $('esito').textContent = ''; app.querySelector(`[data-k="${CSS.escape(strano)}"]`).focus(); app.querySelector(`[data-k="${CSS.escape(strano)}"]`).nextElementSibling.nextElementSibling.textContent = 'È uguale al valore letto: scrivi quello della pagina oppure premi Annulla.'; return; }
+    rispondi(v);
+  });
+  on('mia', () => rispondi(avviso, true)); on('sua', () => rispondi(c.proposta, true));
+  on('ind', () => vai(sez, pos - 1)); on('salta', () => vai(sez, pos + 1)); on('avanti', () => vai(prossima)); on('cambia', inizio);
+  $('tutti').onchange = e => { tutti = e.target.checked; vai(sez); };
+  $('carica').onchange = async e => {
+    try { const f = JSON.parse(await e.target.files[0].text()); if (f.chi !== chi) throw Error(`Il file è di ${f.chi || 'nessuno'}, non di ${chi}.`);
+      for (const s in SEZ) R[s] = {...f.risposte[s], ...R[s]}; salva(); vai(sez);
+    } catch (x) { $('esito').textContent = 'Non caricato: ' + x.message; }
+  };
+}
+$('scarica').onclick = () => {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({chi, data: new Date().toISOString(), risposte: R}, null, 1)], {type: 'application/json'}));
+  a.download = 'verifica_' + chi.replace(/ /g, '_') + '.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName) || avviso !== null) return; const b = {1: '[data-v="1"]', 2: '[data-v="0"]'}[e.key]; if (b) app.querySelector(b)?.click(); });
+inizio();
+</script>
+</body>
+</html>

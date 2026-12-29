@@ -1,5 +1,7 @@
 # Annotazioni a mano
 
+**Il modo più comodo per controllarle è la [pagina di verifica](../../verifica/README.md)**: si clicca e i CSV si compilano da soli. Qui sotto ci sono le regole di giudizio, per chi vuole lavorare sui CSV.
+
 ## `ann_estrazione.csv`: è giusto quello che ha letto il wrapper?
 
 50 pagine (25 per sito, scelte a caso con seed 42), 15 campi per pagina: 750 celle. Sono escluse le pagine guardate mentre si scriveva il wrapper.

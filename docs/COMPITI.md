@@ -1,33 +1,36 @@
 # Macro compiti
 
-Situazione al 28/12/2026. I minimi vengono dalla consegna.
+Situazione al 29/12/2026. I minimi vengono dalla consegna.
 
 | # | Compito | C'è già | Manca |
 |---|---|---|---|
-| 1 | **Estrazione** | wrapper XPath, test, CSV completi (1026 film ComingSoon, 570 Movieplayer) | verificare a mano `ann_estrazione.csv` (750 celle), poi lanciare `valuta_estrazione.py` |
-| 2 | **Allineamento** (HW1) | lettura di Kaggle, 5 metodi confrontati (compreso ReasonAlign), normalizzazione, metriche | verificare a mano `ann_mapping.csv` (59 colonne) |
-| 3 | **Record linkage** (HW2) | 2 strategie di blocking, 5 metodi di matching (compreso ComEM), metriche, tabella integrata | verificare a mano `ann_coppie.csv` (300 coppie), poi rilanciare valutazione e integrazione |
-| 4 | **Wikipedia** (HW5) | 7 query, 70 tabelle giudicate, join con 6 tabelle, join scartati discussi, metriche, `integrata_finale.csv` | verificare a mano `ann_tabelle.csv` (70 tabelle) e `ann_join.csv` (120 abbinamenti) |
-| 5 | **Consegna** | README, fonti e licenze, bozza di relazione (10 pagine) e slide (12) | aggiornare i numeri dopo le verifiche, rileggere, email al professore |
+| 1 | **Estrazione** | wrapper XPath, test, CSV completi (1026 film ComingSoon, 570 Movieplayer) | verificare 50 pagine (750 celle) |
+| 2 | **Allineamento** (HW1) | lettura di Kaggle, 5 metodi confrontati (compreso ReasonAlign), normalizzazione, metriche | verificare 59 colonne |
+| 3 | **Record linkage** (HW2) | 2 strategie di blocking, 5 metodi di matching (compreso ComEM), metriche, tabella integrata; secondo esperimento con Gemini | verificare 300 coppie |
+| 4 | **Wikipedia** (HW5) | 7 query, 70 tabelle giudicate, join con 6 tabelle, join scartati discussi, metriche, `integrata_finale.csv` | verificare 70 tabelle e 120 abbinamenti |
+| 5 | **Consegna** | README, fonti e licenze, bozza di relazione (10 pagine) e slide (29) | aggiornare i numeri dopo le verifiche, rileggere, email al professore |
 
-## Proposta di divisione in tre
+## Chi verifica che cosa
 
-| Persona | Compiti | Può iniziare |
-|---|---|---|
-| **A** | verifica delle annotazioni della fase 1; rilettura della relazione, fasi 1 e 2 | subito |
-| **B** | verifica di mapping e coppie; rilettura della relazione, fase 3 | subito |
-| **C** | verifica di tabelle e join; rilettura della relazione, fase 4 | subito |
-| **Tutti** | esposizione della propria fase; una parte delle annotazioni di ogni fase | alla fine; le annotazioni prima possibile |
+Si fa tutto con la [pagina di verifica](../verifica/README.md): ognuno sceglie il proprio nome e riceve circa un terzo dei casi di **ogni** fase, così sa spiegare anche il lavoro degli altri.
 
-Il codice è completo: restano la verifica delle annotazioni e la rilettura di relazione e slide. Se una verifica cambia le etichette della fase 3, vanno rilanciate anche `integra.py` e la fase 4.
+| Persona | Casi |
+|---|---|
+| Alessio Pecilli | 196 |
+| Alessio Natale Scarpa | 195 |
+| Matteo Cerretani | 208 |
 
-Ognuno deve saper spiegare anche le fasi degli altri: per questo le annotazioni si dividono tra tutti.
+Poi, nell'ordine:
 
-## Da decidere insieme, prima di iniziare
+1. raccogliere i tre file e lanciare `python verifica/importa.py verifica_*.json`;
+2. rilanciare le valutazioni che il programma elenca;
+3. aggiornare i numeri in relazione, slide e README, e togliere l'avviso sulle etichette non verificate;
+4. rileggere tutti la relazione e provare l'esposizione;
+5. mandare al professore l'indirizzo della repo, entro le 18:00 del giorno prima dell'orale.
 
-1. **Le 16 colonne comuni** e il formato dei CSV: [PROPOSTA_COLONNE_E_CSV.md](PROPOSTA_COLONNE_E_CSV.md).
-2. **Va bene il modello locale?** Le fasi 2, 3 e 4 usano `qwen3.5:4b` con Ollama, a costo zero, e lo confrontano con metodi senza LLM. Prompt, risposte e tempi sono in `dati/llm/chiamate.jsonl`.
-3. **Email al professore** su siti usati e pagine HTML.
+## Da decidere insieme
+
+- **`3_record_linkage/vendor/ComEM`** è una copia di [tshu-w/ComEM](https://github.com/tshu-w/ComEM), che al 29/12/2026 non dichiara una licenza. Senza licenza non è chiaro se si possa ridistribuire: conviene sostituire la copia con il link.
 
 ## Regola per non pestarsi i piedi
 
