@@ -17,3 +17,6 @@ dati/esterni/*
 
 # 31 MB, si ricrea con 1_estrazione/leggi_kaggle.py
 dati/1_estratti/estratti_kaggle.csv
+
+# File temporanei di Office
+~$*
