@@ -90,7 +90,7 @@ class SystemOneComparingStrategy:
         mode: Literal["all", "bubble", "knockout"] = "bubble",
         top_k: int = 4,
     ) -> tuple[list[int], list[float]]:
-        """Replica l'algoritmo di sorting di vendor/ComEM/src/comparing.py."""
+        """Replica l'algoritmo di sorting di tshu-w/ComEM, src/comparing.py."""
         cands = candidate_list.candidates
         n = len(cands)
         if n <= 1:

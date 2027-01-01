@@ -1,4 +1,4 @@
-"""Prompt template (da vendor/ComEM, Tab. 5) e schemi tipizzati System One."""
+"""Prompt template (da tshu-w/ComEM, Tab. 5) e schemi tipizzati System One."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from langchain_core.decisions import Choice, Noul, NoulCriteria
 
 from record_linkage.domain.models import EntityRecord
 
-# Template fedeli a vendor/ComEM/src/{matching,comparing,selecting}.py (COLING 2025, Tab. 5)
+# Template fedeli a tshu-w/ComEM, src/{matching,comparing,selecting}.py (COLING 2025, Tab. 5)
 MATCHING_TEMPLATE = Template(
     """Do the two entity records refer to the same real-world film? Answer "Yes" if they do and "No" if they do not.
 Remember: the same film may have an Italian title and an English/original title, and release year can differ by ±1 year across sources. Remakes from different years or sequels with different numbers are NOT the same film.

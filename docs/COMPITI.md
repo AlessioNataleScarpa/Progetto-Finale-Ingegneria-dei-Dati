@@ -17,10 +17,6 @@ Situazione al 01/01/2027. I minimi vengono dalla consegna.
 
 La verifica delle etichette è finita: [com'è andata](../dati/annotazioni/README.md#comè-andata-la-verifica).
 
-## Da decidere insieme
-
-- **`3_record_linkage/vendor/ComEM`** è una copia di [tshu-w/ComEM](https://github.com/tshu-w/ComEM), che al 29/12/2026 non dichiara una licenza. Senza licenza non è chiaro se si possa ridistribuire: conviene sostituire la copia con il link.
-
 ## Regola per non pestarsi i piedi
 
 Ognuno lavora nella cartella della propria fase e su un proprio ramo git. Se cambia il formato di un CSV in `dati/`, avvisa gli altri.

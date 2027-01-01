@@ -113,9 +113,9 @@ Crea un file `.env` (escluso da Git) in `3_record_linkage/` con:
 GEMINI_API_KEY=<la-tua-chiave-ai-studio>
 ```
 
-### Framework ComEM (`vendor/ComEM`)
+### Framework ComEM
 
-La repository open-source [`tshu-w/ComEM`](https://github.com/tshu-w/ComEM) (COLING 2025) e' clonata in `vendor/ComEM/` come riferimento e adattata/migliorata in `record_linkage/matching/comem/`:
+Il codice degli autori è [`tshu-w/ComEM`](https://github.com/tshu-w/ComEM/tree/5b43c5b820637bb3464454f179ce07d7a19dec60) (COLING 2025). Non dichiara una licenza, quindi qui c'è solo il link alla versione usata; il nostro adattamento è in `record_linkage/matching/comem/`:
 
 - **Matching** (`Noul` calibrato)
 - **Comparing** (`Choice` A/B con swap d'ordine e sorting `bubble`/`all`/`knockout`)
