@@ -42,7 +42,7 @@ La pair completeness è misurata sui 108 match annotati. Il campione viene dai d
 
 **Limiti da dichiarare**
 
-- Le etichette sono state proposte da un LLM (Claude) e **vanno ancora verificate da una persona**: [istruzioni](../dati/annotazioni/README.md).
+- Le etichette sono state proposte da un LLM (Claude) e poi controllate a mano, quasi tutte da una persona sola: [dettagli](../dati/annotazioni/README.md).
 - La cascata è stata pensata **dopo** aver guardato i disaccordi tra i metodi, e non c'è un secondo campione di controllo: il suo F1 è ottimista.
 - I match difficili sono solo 19: un errore sposta la recall di 0,05.
 - Il campione contiene apposta molti casi difficili: i numeri non sono una stima su una coppia presa a caso.
@@ -55,7 +55,7 @@ Regola: **al massimo un record per sorgente** in ogni film.
 
 `integrata.csv` ha 40.165 film: 350 in tre sorgenti, 639 in due, gli altri in una sola (quasi tutti solo in Kaggle). Ogni colonna è divisa per sorgente (`durata_min__comingsoon`, `durata_min__kaggle`): nessuna fusione, e la provenienza è nel nome.
 
-**Dopo la verifica delle etichette** si rilanciano i passi 2 e 3: il metodo appreso si allena su quelle.
+**Se cambiano le etichette** si rilanciano i passi 2 e 3: il metodo appreso si allena su quelle.
 
 ## Implementazione alternativa (`record_linkage/`)
 
@@ -70,7 +70,7 @@ Un secondo record linkage, scritto da Alessio Scarpa, con altri modelli. **La ta
 | sorgenti insieme, più film | 1,000 | 1,000 | 1,000 | 1,000 |
 
 - **Perché la riga centrale perde match:** *Il Gladiatore* è sia su Movieplayer (0,559) sia su Kaggle (0,438), ma il modello può sceglierne uno solo. Vale per i preset `gemini_selecting_only` e `comem_system_one`; il preset `_multi` risolve.
-- **1,000 non vuol dire perfetto:** le etichette sono proposte da un altro LLM e non ancora verificate. Vuol dire che i due modelli concordano.
+- **1,000 non vuol dire perfetto:** le coppie sono solo 300, e le etichette, anche se controllate a mano, sono nate dalle proposte di un altro LLM.
 - **Costo:** 804 chiamate, 583.721 token in ingresso, 0 euro con la chiave gratuita (50.000 token al minuto). Le risposte sono in `dati/llm/gemini_linkage.jsonl`.
 - **Non misurati:** `clef-flash` (non scaricato) e `gemma-4-31b-it` (servizio non disponibile a ogni tentativo).
 

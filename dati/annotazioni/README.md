@@ -2,6 +2,19 @@
 
 **Il modo più comodo per controllarle è la [pagina di verifica](../../verifica/README.md)**: si clicca e i CSV si compilano da soli. Qui sotto ci sono le regole di giudizio, per chi vuole lavorare sui CSV.
 
+## Com'è andata la verifica
+
+Le etichette sono state proposte da un LLM (Claude) e controllate tutte a mano, un terzo a testa: 599 casi (50 pagine, 59 colonne, 300 coppie, 70 tabelle, 120 abbinamenti). Di questi, 41 sono stati visti da due persone, sempre d'accordo. 590 proposte sono state confermate. Sulle altre 9 chi controllava non era d'accordo; il caso è stato ridiscusso e la decisione finale, registrata a nome di Alessio Pecilli, è stata quella proposta.
+
+| Caso | Prima risposta | Decisione | Perché |
+|---|---|---|---|
+| Kaggle `release_date` | `data_uscita_it` (Cerretani) | `anno` | è la prima uscita nel mondo, non in Italia |
+| *Il drago si scatena*, Data di uscita | 1972 (Cerretani) | vuota | nella pagina c'è solo Anno: 1972 |
+| *Il Re Leone* nell'elenco dei film in 3D | altro film (Scarpa) | stesso film | una riedizione è lo stesso film |
+| 6 tabelle: `titolo_animazione` 7, `titolo_italiano` 3, 6 e 9, `originale_italiani` 5 e 8 | join non sensato (Scarpa) | sensato | ogni riga parla di quel film |
+
+Le 6 tabelle sono il giudizio meno sicuro. Con la prima risposta i join sensati sarebbero 31 invece di 37 e la F1 del filtro 0,873 invece di 0,961.
+
 ## `ann_estrazione.csv`: è giusto quello che ha letto il wrapper?
 
 50 pagine (25 per sito, scelte a caso con seed 42), 15 campi per pagina: 750 celle. Sono escluse le pagine guardate mentre si scriveva il wrapper.
@@ -16,7 +29,7 @@ Per ogni riga si apre `url`, si cerca il campo `colonna` **nella pagina** e si c
 | La cella è vuota ma nella pagina il campo c'è | `no` | quello della pagina |
 | C'è un valore ma nella pagina il campo non c'è | `no` | vuoto |
 
-`annotatore` ora contiene `Claude (da verificare)`: le risposte sono state proposte da un LLM. Chi controlla una riga la corregge se serve e mette il proprio nome.
+`annotatore` è il nome di chi ha controllato la riga.
 
 **Regole**
 

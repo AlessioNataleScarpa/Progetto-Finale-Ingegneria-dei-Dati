@@ -40,7 +40,7 @@ Le risposte del modello sono in `dati/llm/chiamate.jsonl`: chi rilancia i passi 
 - **Gli errori di ReasonAlign vengono dall'equivalenza:** il modello non riconosce "Titolo originale" di ComingSoon e il vincolo trascina con sé quello di Movieplayer, che era giusto.
 - **Il misto** usa anche nomi e valori. È stato aggiunto **dopo** aver visto quegli errori, quindi il suo F1 è ottimista. Il suo unico errore è `release_date` di Kaggle, scambiata per la data di uscita italiana.
 
-**Limiti:** il riferimento ([ann_mapping.csv](../dati/annotazioni/ann_mapping.csv)) è stato proposto da un LLM (Claude) e **va ancora verificato da una persona**. Con 39 corrispondenze, un errore sposta la recall di 0,026: le differenze piccole non significano molto.
+**Limiti:** il riferimento ([ann_mapping.csv](../dati/annotazioni/ann_mapping.csv)) è stato proposto da un LLM (Claude) e poi controllato a mano dal gruppo. Con 39 corrispondenze, un errore sposta la recall di 0,026: le differenze piccole non significano molto.
 
 **Costo:** `qwen3.5:4b` in locale, 59 chiamate da circa 4 secondi, 0 euro. Vettori con `embeddinggemma`.
 

@@ -93,7 +93,7 @@ Ogni colonna nuova si chiama `attributo__wikipedia_tabella`. `colonne_wikipedia.
 
 ## Limiti da dichiarare
 
-- I giudizi su 70 tabelle e 120 abbinamenti sono stati proposti da un LLM (Claude) e **vanno verificati da una persona**: [istruzioni](../dati/annotazioni/README.md).
+- I giudizi su 70 tabelle e 120 abbinamenti sono stati proposti da un LLM (Claude) e poi controllati a mano. Su 6 tabelle il primo controllo era diverso: con quel giudizio i join sensati sarebbero 31 invece di 37 e la F1 del filtro 0,873 invece di 0,961 ([dettagli](../dati/annotazioni/README.md#comè-andata-la-verifica)).
 - Il dump è del 2016-2017: i film più recenti non ci sono.
 - Gli Oscar prima del 1959 non trovano il film, perché dal CSV Kaggle si prendono solo i film dal 1959 in poi.
 

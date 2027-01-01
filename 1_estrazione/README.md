@@ -30,4 +30,4 @@ La lista è già nella repo: **usate quella**, così abbiamo tutti gli stessi fi
 
 - **L'unico errore:** quando il titolo originale è uguale a quello italiano, ComingSoon lo scrive solo nella testata e il wrapper non lo legge. Su tutte le 1026 pagine, dove manca nella scheda la testata ripete il titolo (291) o non dice nulla (140): la copia fatta nella fase 2 non perde informazione.
 - **Non corretto di proposito:** cambiare il wrapper dopo aver visto il campione renderebbe ottimista la misura.
-- **Attenzione:** le etichette sono state proposte da un LLM (Claude), leggendo le pagine salvate, e **vanno verificate da una persona** ([istruzioni](../dati/annotazioni/README.md)).
+- **Etichette:** proposte da un LLM (Claude), leggendo le pagine salvate, e poi controllate a mano dal gruppo ([dettagli](../dati/annotazioni/README.md)).

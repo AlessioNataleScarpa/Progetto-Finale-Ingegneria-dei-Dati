@@ -18,16 +18,16 @@ Dump Wikipedia ─────────► 4_arricchimento (HW5) ─► dati/
 
 | Cartella | Cosa fa | Stato |
 |---|---|---|
-| [1_estrazione](1_estrazione) | wrapper XPath: dalle pagine web ai CSV | **fatta**: 1026 film da ComingSoon, 570 da Movieplayer; 750 celle da verificare a mano |
-| [2_allineamento](2_allineamento) | stesse colonne per tutte le sorgenti | **fatta**; mapping di riferimento da verificare a mano |
-| [3_record_linkage](3_record_linkage) | stesso film = stessa riga | **fatta**; 300 coppie da verificare a mano |
-| [4_arricchimento](4_arricchimento) | ricerca in Wikipedia e join | **fatta**: 909 film arricchiti da 6 tabelle; giudizi da verificare a mano |
+| [1_estrazione](1_estrazione) | wrapper XPath: dalle pagine web ai CSV | **fatta**: 1026 film da ComingSoon, 570 da Movieplayer |
+| [2_allineamento](2_allineamento) | stesse colonne per tutte le sorgenti | **fatta** |
+| [3_record_linkage](3_record_linkage) | stesso film = stessa riga | **fatta** |
+| [4_arricchimento](4_arricchimento) | ricerca in Wikipedia e join | **fatta**: 909 film arricchiti da 6 tabelle |
 
 `comune/` contiene le funzioni usate da più fasi: lettura dei CSV e accesso al modello locale.
 
 **Relazione e slide:** [Relazione.pdf](docs/relazione/Relazione.pdf) ([Word](docs/relazione/Relazione.docx)), [Slide.pptx](docs/slide/Slide.pptx) ([PDF](docs/slide/Slide.pdf)).
 
-**Da fare a mano:** controllare le etichette con la [pagina di verifica](verifica/README.md).
+**Etichette di valutazione:** proposte da un LLM e poi controllate tutte a mano dal gruppo con la [pagina di verifica](verifica/README.md) ([com'è andata](dati/annotazioni/README.md#comè-andata-la-verifica)).
 
 **Chi fa cosa:** [docs/COMPITI.md](docs/COMPITI.md). **Fonti e licenze:** [docs/FONTI.md](docs/FONTI.md).
 

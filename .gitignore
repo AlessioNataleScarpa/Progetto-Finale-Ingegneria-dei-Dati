@@ -20,3 +20,5 @@ dati/1_estratti/estratti_kaggle.csv
 
 # File temporanei di Office
 ~$*
+# Risposte scaricate dalla pagina di verifica: finiscono nei CSV con importa.py
+/verifica_*.json
