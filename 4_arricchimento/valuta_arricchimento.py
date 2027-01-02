@@ -81,9 +81,11 @@ def main():
         r["quota_valori_unici"] = f"{chiavi[r['query']]:.2f}"
     da_chiave = [int(chiavi[r["query"]] >= 0.9) for r in tabelle]
     risposte = [filtro_llm(r) for r in tabelle]
+    guidato = [a and b for a, b in zip(da_chiave, risposte)]  # LLM guidato: giudica solo le tabelle che passano il vincolo
     filtro = [{"filtro": "nessuno"} | misure(sum(veri), len(veri), sum(veri)),
               {"filtro": "llm"} | misure(sum(a and b for a, b in zip(risposte, veri)), sum(risposte), sum(veri)),
-              {"filtro": "colonna chiave"} | misure(sum(a and b for a, b in zip(da_chiave, veri)), sum(da_chiave), sum(veri))]
+              {"filtro": "colonna chiave"} | misure(sum(a and b for a, b in zip(da_chiave, veri)), sum(da_chiave), sum(veri)),
+              {"filtro": "chiave e poi llm"} | misure(sum(a and b for a, b in zip(guidato, veri)), sum(guidato), sum(veri))]
 
     for nome, righe in (("ricerca", ricerca), ("join", join), ("filtro", filtro)):
         print(nome.upper())

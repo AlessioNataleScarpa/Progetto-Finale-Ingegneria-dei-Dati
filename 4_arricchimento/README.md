@@ -52,8 +52,11 @@ Le query usano i film presenti in almeno due sorgenti; quella sui film italiani 
 | nessuno | 0,529 | 1,000 | 0,692 |
 | LLM locale, sì o no su ogni tabella | 0,545 | 0,973 | 0,699 |
 | **colonna chiave:** almeno il 90% dei valori sta in un film solo | 0,925 | 1,000 | 0,961 |
+| LLM guidato: prima la colonna chiave, poi il modello sulle tabelle rimaste | 0,923 | 0,973 | 0,947 |
 
 Il modello piccolo dice quasi sempre sì, anche all'Eurovision. Funziona invece una regola sulle chiavi: se la colonna non identifica un film, unirla porta righe di altri film. La soglia però è stata scelta dopo aver visto i risultati e giudica 7 query, non 70 tabelle indipendenti.
+
+**LLM guidato:** il vincolo toglie 30 tabelle, poi il modello giudica le 40 rimaste. Va molto meglio che da solo (0,947 contro 0,699), ma non migliora la regola: scarta una tabella sola, quella dei Golden Globe per la colonna sonora, che era buona, e accetta le 3 sbagliate (*Done In 60 Seconds Award* due volte e *List of animated feature films awards*). Una tabella di differenza è poco per dire quale dei due è migliore. Nella pipeline resta la regola. Questa prova è stata aggiunta dopo aver visto gli altri risultati.
 
 ## 3. Join: sei tabelle
 
